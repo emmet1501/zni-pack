@@ -25,7 +25,7 @@
     "colosse"
    ],
    "every": 5,
-   "version": "2026.12.31-18.35.08",
+   "version": "2026.12.31-18.58.20",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 87
@@ -50,11 +50,11 @@
   }
  ],
  "launcher": {
-  "build": 18,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/47f5f9110fbbd157019f329575372103fddd34a7d2c99167c026397121e72177.bin",
-  "size": 10117770,
-  "sha256": "47f5f9110fbbd157019f329575372103fddd34a7d2c99167c026397121e72177",
-  "sig": "vek2zzg75Xwi/mcWuIdmq+rtBrmy0SoKMCiRuRfu+DTDCF+mg12Cnw+qckpdThwciNLvMrIcIKxHohfk3qfECQ=="
+  "build": 19,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/02c1719e75fa82c2809332223480c4b4d57820feb65126188eae7e2a7fb94c70.bin",
+  "size": 10138250,
+  "sha256": "02c1719e75fa82c2809332223480c4b4d57820feb65126188eae7e2a7fb94c70",
+  "sig": "RrmunY3hCmNoxvZec66wuwfuheUTh6AhoQiNF0AQx7aOn5rW8X7DhJBCsxgrZECXezL+6ALiSWZVpWxhI7z7Dg=="
  },
  "posts": [
   {

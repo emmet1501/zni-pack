@@ -3,21 +3,26 @@
  "packs": [
   {
    "id": "zni",
-   "name": "ZNI",
+   "name": "ZNI 2027",
    "file": "pack.json",
    "theme": "nuit",
    "decor": "pizzeria",
-   "version": "2026.12.31-17.12.08",
+   "decors": [
+    "pizzeria",
+    "colosse"
+   ],
+   "every": 5,
+   "version": "2026.12.31-17.39.17",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 87
   }
  ],
  "launcher": {
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/21b22c2473c18970f50770a7ec83b725ac3fe67547234d00d64e731e3b21c1be.bin",
-  "size": 9851530,
-  "sha256": "21b22c2473c18970f50770a7ec83b725ac3fe67547234d00d64e731e3b21c1be",
-  "sig": "pmAXyRpNI9Ht3QCJRkrf+AX/d5uCL21Aq/3KWo+Re20ddh34keiam5BSRoy29CSkcu8iceX1C2BzmTEPP9pSDg=="
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/ed2e7f35c72364153145a4ff301b903e41085f01db5a0816c2ea2a13728de42c.bin",
+  "size": 9881738,
+  "sha256": "ed2e7f35c72364153145a4ff301b903e41085f01db5a0816c2ea2a13728de42c",
+  "sig": "U53e6Ny1vxD5SumHktH7/JaxeTyfiRgzjO4pSPRlJfOohCvW1/4FQNxQ/4s6wK8thFL0d3+xFJ7KQsSL2UnLAw=="
  }
 }

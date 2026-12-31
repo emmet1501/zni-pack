@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "zni",
+   "name": "ZNI",
+   "file": "pack.json",
+   "theme": "aube",
+   "version": "2026.12.31-16.39.34",
+   "minecraft": "1.20.1",
+   "loader": "forge",
+   "mods": 87
+  }
+ ],
+ "launcher": {
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/6fa291c00daea84e33589c1b26321c4a27e89cdcab7f5607424bb5fe5bfe098d.bin",
+  "size": 9462922,
+  "sha256": "6fa291c00daea84e33589c1b26321c4a27e89cdcab7f5607424bb5fe5bfe098d",
+  "sig": "vwS4XcYt52h5VhkKxfQ91YVYKIoZfFL7f2fjZ/2TtTGpg+Z1gTb63p5m9YB3lomrFMC+nQ3F/ykI+kBs39aZCw=="
+ }
+}

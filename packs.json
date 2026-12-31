@@ -7,17 +7,17 @@
    "file": "pack.json",
    "theme": "nuit",
    "decor": "pizzeria",
-   "version": "2026.12.31-17.02.18",
+   "version": "2026.12.31-17.12.08",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 87
   }
  ],
  "launcher": {
-  "build": 7,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/cbdbfab70a14799e6d7a0bb146fb8acaacbf1c43a08355e5cea1312aa1c1a050.bin",
-  "size": 9841802,
-  "sha256": "cbdbfab70a14799e6d7a0bb146fb8acaacbf1c43a08355e5cea1312aa1c1a050",
-  "sig": "MJ9vUgJ7NfTZn3zvBrDaJiLejlDrFwoFTwPUzyOvuKL1dBsxt6xk7acsSutrAGxT56ERehrNw7jSJcS9iUsOAQ=="
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/21b22c2473c18970f50770a7ec83b725ac3fe67547234d00d64e731e3b21c1be.bin",
+  "size": 9851530,
+  "sha256": "21b22c2473c18970f50770a7ec83b725ac3fe67547234d00d64e731e3b21c1be",
+  "sig": "pmAXyRpNI9Ht3QCJRkrf+AX/d5uCL21Aq/3KWo+Re20ddh34keiam5BSRoy29CSkcu8iceX1C2BzmTEPP9pSDg=="
  }
 }

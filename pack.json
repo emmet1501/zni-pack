@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "ZNI",
- "version": "2026.12.31-15.28.22",
+ "version": "2026.12.31-16.04.02",
  "minecraft": "1.20.1",
  "forge": "47.4.32",
  "files": [
@@ -2489,5 +2489,18 @@
   "ZNI Menu Fix.zip",
   "Beautiful-Enchanted-Books-MC-1.20.X-9.1.0.zip"
  ],
- "shader": "ComplementaryReimagined_r5.10.1.zip"
+ "shader": "ComplementaryReimagined_r5.10.1.zip",
+ "news": [
+  {
+   "version": "2026.12.31-16.04.02",
+   "text": "Test"
+  }
+ ],
+ "launcher": {
+  "build": 3,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/2c807e21f901826304e06011090b83116f472bc111651a7fb2435ccf14679a6d.bin",
+  "size": 9034378,
+  "sha256": "2c807e21f901826304e06011090b83116f472bc111651a7fb2435ccf14679a6d",
+  "sig": "pm0Kef87VbIXx78oqATjxBDr9qIaUGjR6TmN57GqGcPMv5dSGwzFelK8t27FlTJIskeQesWv5qanLcF1Vui5Bw=="
+ }
 }

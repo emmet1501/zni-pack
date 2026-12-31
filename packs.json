@@ -16,6 +16,24 @@
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 87
+  },
+  {
+   "id": "les-sans-avenirs",
+   "name": "Les Sans Avenirs 2026",
+   "text": "Survie terminer",
+   "file": "packs/les-sans-avenirs.json",
+   "theme": "aube",
+   "decors": [
+    "aube",
+    "jour",
+    "nuit",
+    "braise"
+   ],
+   "every": 5,
+   "version": "2026.12.31-17.40.14",
+   "minecraft": "1.20.1",
+   "loader": "forge",
+   "mods": 79
   }
  ],
  "launcher": {

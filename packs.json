@@ -8,7 +8,7 @@
    "file": "packs/handicap-26-3.json",
    "theme": "jour",
    "decor": "royaume",
-   "version": "2026.12.31-17.55.01",
+   "version": "2026.12.31-18.34.14",
    "minecraft": "26.3",
    "loader": "neoforge",
    "mods": 7
@@ -50,11 +50,11 @@
   }
  ],
  "launcher": {
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/a5aa643b97bd09ec06be4c0da4532e4ccc614cf25a3079a950ba5bdb0db0a343.bin",
-  "size": 9975946,
-  "sha256": "a5aa643b97bd09ec06be4c0da4532e4ccc614cf25a3079a950ba5bdb0db0a343",
-  "sig": "MtkBDVg6r2SPzS+YQhfYtZU24k92IppsSlTs4dNzikMj7QBDSqMYWW4bINsTexmQeOwJ7fvBlGhX3UbI42qRBQ=="
+  "build": 18,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/47f5f9110fbbd157019f329575372103fddd34a7d2c99167c026397121e72177.bin",
+  "size": 10117770,
+  "sha256": "47f5f9110fbbd157019f329575372103fddd34a7d2c99167c026397121e72177",
+  "sig": "vek2zzg75Xwi/mcWuIdmq+rtBrmy0SoKMCiRuRfu+DTDCF+mg12Cnw+qckpdThwciNLvMrIcIKxHohfk3qfECQ=="
  },
  "posts": [
   {

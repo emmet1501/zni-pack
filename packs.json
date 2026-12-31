@@ -3,7 +3,8 @@
  "packs": [
   {
    "id": "zni",
-   "name": "ZNI 2027",
+   "name": "Les Sans Avenirs 2027",
+   "text": "Nouvelle survie bientôt dispo !",
    "file": "pack.json",
    "theme": "nuit",
    "decor": "pizzeria",
@@ -12,7 +13,7 @@
     "colosse"
    ],
    "every": 5,
-   "version": "2026.12.31-17.39.17",
+   "version": "2026.12.31-17.43.34",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 87

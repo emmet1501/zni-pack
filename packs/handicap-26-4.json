@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "name": "Handicap",
+ "version": "2026.12.31-17.44.20",
+ "minecraft": "26.4",
+ "forge": "26.4.0.34-beta",
+ "loader": "neoforge",
+ "files": [
+  {
+   "path": "mods/Jade-mc26.4-NeoForge-26.4.3.jar",
+   "size": 1108648,
+   "sha256": "5e9b6d26d3a05dd2a912ec2f8e4e69bbe60e482f298bb049b9c6dfb9650925c4",
+   "url": "https://edge.forgecdn.net/files/10398/159/Jade-mc26.4-NeoForge-26.4.3.jar",
+   "name": "Jade 🔍",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/207/323/256/256/636965628804677340.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/jade"
+  },
+  {
+   "path": "mods/handicap-neoforge-1.10.0-mc26.4.jar",
+   "size": 747870,
+   "sha256": "a30b6994dfeb4f504fb6b46e417684f5f061b13b9b94cf3b7e39844ff9428430",
+   "url": "https://edge.forgecdn.net/files/10648/486/handicap-neoforge-1.10.0-mc26.4.jar",
+   "name": "Handicap - Random disabilities",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/2138/323/256/256/639282184767791449.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/handicap"
+  },
+  {
+   "path": "mods/jei-26.4.1-neoforge-32.5.0.18.jar",
+   "size": 7149622,
+   "sha256": "ae5669105d44e05e694433035717cbc97b38c80b6c3d5a01b141fb9a8fef06fc",
+   "url": "https://edge.forgecdn.net/files/10467/788/jei-26.4.1-neoforge-32.5.0.18.jar",
+   "name": "Just Enough Items (JEI)",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/29/69/256/256/635838945588716414.jpeg",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/jei"
+  },
+  {
+   "path": "mods/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+   "size": 347853,
+   "sha256": "28bf391066c7a8f7ee14da007f3022d33f1f4425934c5a720c17b97dd6fbaedf",
+   "url": "https://edge.forgecdn.net/files/10459/390/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+   "name": "MezzConfig",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/2038/374/256/256/639246433191280078.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig"
+  },
+  {
+   "path": "mods/voicechat-neoforge-2.6.28-26.4.jar",
+   "size": 4938611,
+   "sha256": "55baeb41063311530f9601d07b3ccd5cb40ca1408a6f81437d55790c5913bbcd",
+   "url": "https://edge.forgecdn.net/files/10251/819/voicechat-neoforge-2.6.28-26.4.jar",
+   "name": "Simple Voice Chat",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/391/367/256/256/637584172062782791.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"
+  }
+ ],
+ "resourcePacks": [],
+ "news": [
+  {
+   "version": "2026.12.31-17.44.20",
+   "text": "Première version du pack."
+  }
+ ]
+}

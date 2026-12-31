@@ -1,0 +1,2493 @@
+{
+ "format": 1,
+ "name": "ZNI",
+ "version": "2026.12.31-15.28.22",
+ "minecraft": "1.20.1",
+ "forge": "47.4.32",
+ "files": [
+  {
+   "path": "config/ad_astra-client.jsonc",
+   "size": 493,
+   "sha256": "eff1be886673bc30e4dde7030f6970915c5c1c648d671f81bae5c941025705b3",
+   "inBundle": true
+  },
+  {
+   "path": "config/ad_astra.jsonc",
+   "size": 3039,
+   "sha256": "52e9c20de34fd2fd4c0410697538922c8a63591da58117c40c88c681e08f7264",
+   "inBundle": true
+  },
+  {
+   "path": "config/advancednetherite-client.toml",
+   "size": 440,
+   "sha256": "228f901e5c0b87acb48dd1f7bfe7c53cf5cc38fa06a59155efb70c59b035dbec",
+   "inBundle": true
+  },
+  {
+   "path": "config/advancednetherite-common.toml",
+   "size": 2723,
+   "sha256": "74262502043c0b5e1e57d549981efbe4123be357a130f385979a9b6adb70138b",
+   "inBundle": true
+  },
+  {
+   "path": "config/aether-client.toml",
+   "size": 4639,
+   "sha256": "2a28363e68655bf2d6f72debbe6f9345e4b60f3faa89c9af232b4b50af51b7eb",
+   "inBundle": true
+  },
+  {
+   "path": "config/aether-common.toml",
+   "size": 1351,
+   "sha256": "c48fcf909782f15a5e7da5b1adf223bb23b19d335b03dbc20eafaf6fdc33e763",
+   "inBundle": true
+  },
+  {
+   "path": "config/aether/aether_customizations.txt",
+   "size": 84,
+   "sha256": "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1",
+   "inBundle": true
+  },
+  {
+   "path": "config/aether/sun_altar_whitelist.json",
+   "size": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves-client.toml",
+   "size": 1900,
+   "sha256": "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves-general.toml",
+   "size": 6084,
+   "sha256": "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/abyssal_chasm.json",
+   "size": 272,
+   "sha256": "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/candy_cavity.json",
+   "size": 227,
+   "sha256": "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/forlorn_hollows.json",
+   "size": 226,
+   "sha256": "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/magnetic_caves.json",
+   "size": 226,
+   "sha256": "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/primordial_caves.json",
+   "size": 227,
+   "sha256": "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexscaves_biome_generation/toxic_caves.json",
+   "size": 226,
+   "sha256": "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs.toml",
+   "size": 36192,
+   "sha256": "7c01df704a66653df7793e4c6a856815be283106df03765f196c89bd962d463c",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+   "size": 754,
+   "sha256": "df14afd6e1e96ace0dc8e4c71bc325e3baec8dbeaebf61f682561a70fc145f9d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/anaconda_spawns.json",
+   "size": 1036,
+   "sha256": "ca961946a7b3c6e9abcb1bb82bbf36e1f9ce01d11769a06a7fbff6351293ff5d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/anteater_spawns.json",
+   "size": 1166,
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/bald_eagle_spawns.json",
+   "size": 2723,
+   "sha256": "f8b51a798bfa4b51e0ee8fb78c860ca5b2677583db10584792a0e1548f17d396",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/banana_slug_spawns.json",
+   "size": 1697,
+   "sha256": "1d5d0ce4ef42e94f0361c41b4b2402b64e87f0b1b987e1f1b2f6b2ac377211a7",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/bison_spawns.json",
+   "size": 1761,
+   "sha256": "78e726ed002a31f5084a7b49fcce467c5623a046981d6c59d9ed7c4eb6cdbb1e",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/blobfish_spawns.json",
+   "size": 146,
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/blue_jay_spawns.json",
+   "size": 4020,
+   "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/bone_serpent_spawns.json",
+   "size": 257,
+   "sha256": "47eef91378d3d6455a911d58cc3afdbfcdda7fd49968a7921b22620faa8ff672",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/bunfungus_spawns.json",
+   "size": 486,
+   "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+   "size": 642,
+   "sha256": "73b8f83ddfa936642b38af1003e3c47eab6f089ad61612ee5181137409038f57",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cachalot_whale_spawns.json",
+   "size": 893,
+   "sha256": "fb901f1ea0bce7b9fb51dfaeb565539a3c1a9ee86bafb49caddac7ca1002e296",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/caiman_spawns.json",
+   "size": 291,
+   "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/capuchin_monkey_spawns.json",
+   "size": 1184,
+   "sha256": "83b68d395236771ae9276f48b2988cfa9eb65e14dc41531b37a6b4e77c64859a",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/catfish_spawns.json",
+   "size": 1097,
+   "sha256": "3c097d29c1f74807815d4c13e3586a76528ac3c104670ce95852bd3b62f9e16e",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cave_centipede_spawns.json",
+   "size": 2200,
+   "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cockroach_spawns.json",
+   "size": 2085,
+   "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/comb_jelly_spawns.json",
+   "size": 414,
+   "sha256": "cf9ba87b0d2001543fe09d8f6a4c602c03644643a9bd49d1e9ca0b041ab4dc02",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cosmaw_spawns.json",
+   "size": 371,
+   "sha256": "8e1d05a9b4ab8b923ff4951ef391665f3bdd218d943152f6f1f57509786bc0f7",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/cosmic_cod_spawns.json",
+   "size": 139,
+   "sha256": "aed14e990ed38ee78214b1ea4a15e06bca1b8d098e1e440596be9ab14e4403b8",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/crimson_mosquito_spawns.json",
+   "size": 785,
+   "sha256": "104fa9ce71421c5023abba88ce382957828b22341b44c2d03b3300b760482c9d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/crocodile_spawns.json",
+   "size": 1007,
+   "sha256": "a73d36d1b5dd75eb20f6143193b991e942f4ef4cef725835b66ec01197d7074f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/crow_spawns.json",
+   "size": 5146,
+   "sha256": "cace87b5d504be10d1fff107ad14349066ae1c39d5200a7a29bdd5476167d9b8",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+   "size": 145,
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/dropbear_spawns.json",
+   "size": 403,
+   "sha256": "0fa8f72e4c73805727577a343758cfd39377cbdadebb88b6b2343183053e16cb",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/elephant_spawns.json",
+   "size": 1163,
+   "sha256": "cac271d780a6ed65db7b22e6944b6d456805d72b309865d6293ad6aa4f60c3e2",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/emu_spawns.json",
+   "size": 1661,
+   "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/endergrade_spawns.json",
+   "size": 250,
+   "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/enderiophage_spawns.json",
+   "size": 603,
+   "sha256": "846748f4f352dead7fae39221d653713b7cbd775eaf10f80e0dea86f4e9ccb9a",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/farseer.json",
+   "size": 266,
+   "sha256": "c245528d844458d8ac416572ee0df7575bb23d58beb07367d4cd55c66fec9000",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/flutter_spawns.json",
+   "size": 147,
+   "sha256": "f729be2a0bc7bccc88cde40464f990d6074bfcf52a0d1d6719d8ebcd63c496ff",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/fly_spawns.json",
+   "size": 145,
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/flying_fish_spawns.json",
+   "size": 716,
+   "sha256": "69904b309696b6081cdec1ea87bdb62f84886cf6dac600a8bca231860c3a3f2f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/frilled_shark_spawns.json",
+   "size": 146,
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/froststalker_spawns.json",
+   "size": 934,
+   "sha256": "2cc43cdc9df3b20cc2eeb75a3c11736558f544571640607d08dec5c0a939c02d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/gazelle_spawns.json",
+   "size": 1050,
+   "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/gelada_monkey_spawns.json",
+   "size": 1001,
+   "sha256": "cdd0380bfa9b754856150966a042f807ac48d2f9409f4f2b543be19e87f4c41f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/giant_squid_spawns.json",
+   "size": 146,
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/gorilla_spawns.json",
+   "size": 1053,
+   "sha256": "8c90151f66a632b01e7b8f6998f72618720aae5362c1df0bdd7fefdb13cc20c8",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/grizzly_bear_spawns.json",
+   "size": 4020,
+   "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/guster_spawns.json",
+   "size": 1132,
+   "sha256": "263974f58a4b48df633648246820681745da9f9e16f30fefe6e07f576251dfb1",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/hammerhead_shark_spawns.json",
+   "size": 254,
+   "sha256": "a5eeb1a3843a12ef4fde1d8a3a5f13161034457c0901d3f938aa71a20e6712f3",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/hummingbird_spawns.json",
+   "size": 3029,
+   "sha256": "6aa305d47ca32364d445c04c8a20da36a7ccef97955c27e834d4114604d2785d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/jerboa_spawns.json",
+   "size": 1252,
+   "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/kangaroo_spawns.json",
+   "size": 1661,
+   "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/komodo_dragon_spawns.json",
+   "size": 775,
+   "sha256": "695a3eb4d61a8208cc634871c237b0e6efc980ac668793f4686848e32cda0907",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/laviathan_spawns.json",
+   "size": 142,
+   "sha256": "07d0215377f12f1299ec46b6277426c3cf957aa1d310c97fa943cdf5ace8d260",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/leafcutter_anthill_spawns.json",
+   "size": 1166,
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/lobster_spawns.json",
+   "size": 398,
+   "sha256": "bb0c918e8dbd4d003417a1bcabb38b8433d1f9be95fe6f8feef95d30616b49a7",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/maned_wolf_spawns.json",
+   "size": 1037,
+   "sha256": "8483d96341369b430ff2ebfebd7562b0c58c40b96be541cc88189fc696606a0d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/mantis_shrimp_spawns.json",
+   "size": 385,
+   "sha256": "4f6099fe4d9f99530f9f0f9bae7e55c0713506efdc47da69d227ae62137647e4",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/mimic_octopus_spawns.json",
+   "size": 373,
+   "sha256": "9c68a433ab6f75ff9e8d46868480158e4c1f46949779cb0b0d973f7759dbfc2d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/mimicube_spawns.json",
+   "size": 365,
+   "sha256": "fcace6e8c558df6eb13827f7a2b4a7f43c9fdfd3015331bd7e277329ca034c34",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/moose_spawns.json",
+   "size": 2291,
+   "sha256": "abac051da2458ec848604b66a6d7889f7c715060bb9706c1d1822155127d096c",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/mudskipper_spawns.json",
+   "size": 291,
+   "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/mungus_spawns.json",
+   "size": 486,
+   "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/murmur.json",
+   "size": 2200,
+   "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/orca_spawns.json",
+   "size": 255,
+   "sha256": "2e62ae273c3488a294068e5ed737dbf08791f4758cd3659308824d7bf4ece377",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/platypus_spawns.json",
+   "size": 625,
+   "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/potoo_spawns.json",
+   "size": 148,
+   "sha256": "59c5832a40ef0e7212a4d499862f931a5dfcd3ff6d68598153f1274191b0939d",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/raccoon_spawns.json",
+   "size": 3712,
+   "sha256": "2f353aa8720d03fbdef9d9e4932ecc4435b7923bbc72191fab6f46acb66d3a12",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/rain_frog_spawns.json",
+   "size": 1252,
+   "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/rattlesnake_spawns.json",
+   "size": 1646,
+   "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/rhinoceros_spawns.json",
+   "size": 1050,
+   "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/roadrunner_spawns.json",
+   "size": 1646,
+   "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/rocky_roller_spawns.json",
+   "size": 673,
+   "sha256": "98dc351abc061685560adc82bd3ffa6e4c87d4faab81e9bb6a9e2a6f07cdb177",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/seagull_spawns.json",
+   "size": 1296,
+   "sha256": "4dca182ebef46ea0076b8e8066add18f69527cf2f81da83e77e0409127c92dc4",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/seal_spawns.json",
+   "size": 877,
+   "sha256": "ef706c1e2ba0b9356523f8aeb3679303ab98d85c9b761d0e55962e930be4d8e6",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/shoebill_spawns.json",
+   "size": 623,
+   "sha256": "0d8683c0a1b8176d4e89f88c4f3b1e6fbf6b269781497a190749904c7323eeec",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/skelewag_spawns.json",
+   "size": 374,
+   "sha256": "86aad88d05c283679e85900cab1bf3977d496849005ac068a14e40b93db35aa2",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/skreecher.json",
+   "size": 276,
+   "sha256": "f812e719afb24421c6853dacf4d1f66864305e335cfdf6193613d7c408ecab30",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/skunk_spawns.json",
+   "size": 2037,
+   "sha256": "01cc2eb4d92ba30b7301b9325a353cd96c5c7ff263c348795bfb34698cf8f11b",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/snow_leopard_spawns.json",
+   "size": 1808,
+   "sha256": "fdf546af7c7ff2307d0862c0802450eef1e99554af3a340e7a6af69fa5785ea5",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/soul_vulture_spawns.json",
+   "size": 523,
+   "sha256": "45407796e49769550eef92fd3953daa191c85aaf032fb2be32fe591b0199a172",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/spectre_spawns.json",
+   "size": 250,
+   "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/straddler_spawns.json",
+   "size": 664,
+   "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/stradpole_spawns.json",
+   "size": 664,
+   "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/sugar_glider_spawns.json",
+   "size": 418,
+   "sha256": "cec5208e2e9f12aa8ce13d0f6d34a18500a77d143441c9b511df21c623fe368f",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/sunbird_spawns.json",
+   "size": 3925,
+   "sha256": "7b82ff39e191bd213cd8ecf06ff9a78c4658e6f6b9d8b48a4fcc4017e7268cb5",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/tarantula_hawk_spawns.json",
+   "size": 1252,
+   "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/tasmanian_devil_spawns.json",
+   "size": 1908,
+   "sha256": "40c769365424d492a4c17700bb8cfac4c8ce7fac2bc16728f0c4287e3a043130",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/terrapin_spawns.json",
+   "size": 625,
+   "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/tiger_spawns.json",
+   "size": 1209,
+   "sha256": "f88fc1b519759fe41347afca59030619365e173c577e8c1adfcb88777078d066",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/toucan_spawns.json",
+   "size": 1166,
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/triops_spawns.json",
+   "size": 1252,
+   "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/tusklin_spawns.json",
+   "size": 882,
+   "sha256": "9ab4772704660c679ea30dff2db2c1272843e00675e2a7e610adcc6486120c3c",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/underminer.json",
+   "size": 2085,
+   "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/void_worm_spawns.json",
+   "size": 18,
+   "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/warped_mosco_spawns.json",
+   "size": 18,
+   "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273",
+   "inBundle": true
+  },
+  {
+   "path": "config/alexsmobs/warped_toad_spawns.json",
+   "size": 661,
+   "sha256": "72126b26d7f3ae03b80df97dd103e0cec87d10829e86ac8b08da23abc7b318d8",
+   "inBundle": true
+  },
+  {
+   "path": "config/attributefix.json",
+   "size": 4886,
+   "sha256": "3cf42bd16b3888adf3fbb034639026719d9622c68c2a0cd930cb553faf9f1d32",
+   "inBundle": true
+  },
+  {
+   "path": "config/betterdungeons-forge-1_20.toml",
+   "size": 3486,
+   "sha256": "946ce267d09bcedf40defb277de8b64ee72b37118230d47b20eabf55aa32f91a",
+   "inBundle": true
+  },
+  {
+   "path": "config/biomesoplenty/biome_toggles.json",
+   "size": 1999,
+   "sha256": "6184168c00c4f45e874e0043304992c67beb5d5306e6150dec4f79dd4dd24b71",
+   "inBundle": true
+  },
+  {
+   "path": "config/biomesoplenty/generation.toml",
+   "size": 619,
+   "sha256": "9de600b6c85029f74a7549a6f7074065ac55310666c54bebd4c3bf573b0379d7",
+   "inBundle": true
+  },
+  {
+   "path": "config/block_factorys_bosses-client.toml",
+   "size": 2639,
+   "sha256": "2683821a189ca16e340c9e9cd22517be98362ad6f083e56d789d0f7e0a708b13",
+   "inBundle": true
+  },
+  {
+   "path": "config/buddycards-common.toml",
+   "size": 3531,
+   "sha256": "b94f79778ccc715be5739a1b12351e045a9115026254568c36c290aef82a2d38",
+   "inBundle": true
+  },
+  {
+   "path": "config/carryon-client.toml",
+   "size": 590,
+   "sha256": "eb247bd22d2ae144c4cb1a2f24862e6aeb1467167d36112258ad36b6da0597db",
+   "inBundle": true
+  },
+  {
+   "path": "config/carryon-common.toml",
+   "size": 8936,
+   "sha256": "1546e52ef3df8dcbd2c0715bcf1e5fffe52f5e7267cc908334b81de0da79b653",
+   "inBundle": true
+  },
+  {
+   "path": "config/cataclysm-client.toml",
+   "size": 527,
+   "sha256": "5e86c85e31fac2d0427f506c5569dac3dc2d5e1f1c4a51d249f373feac89e642",
+   "inBundle": true
+  },
+  {
+   "path": "config/cataclysm-common.toml",
+   "size": 26343,
+   "sha256": "ff05ff6bd50062f7f2519f16c50adece732127ccb61a12017b17638a334b5226",
+   "inBundle": true
+  },
+  {
+   "path": "config/citadel-common.toml",
+   "size": 648,
+   "sha256": "3fcd8013137a86c00953d4be1e56945b84b87594be722bbf3b3be8d752e2577f",
+   "inBundle": true
+  },
+  {
+   "path": "config/citresewn.json",
+   "size": 139,
+   "sha256": "f40a21e858b346630f19d8b0724fe94473ae3db46f856fa8338da5e13364ad18",
+   "inBundle": true
+  },
+  {
+   "path": "config/creeperconfetti-common.toml",
+   "size": 405,
+   "sha256": "0833e71336d461c9f3e2a3f469f5730afc4f9b8523d7ce538a6901245c06de27",
+   "inBundle": true
+  },
+  {
+   "path": "config/cumulus_menus-client.toml",
+   "size": 314,
+   "sha256": "0eb89b1fa94f77af773a35f20672c340e025b1c40218bb5747b0c1fe0852eadd",
+   "inBundle": true
+  },
+  {
+   "path": "config/cupboard.json",
+   "size": 1364,
+   "sha256": "aa0b18642df9fb56c45e03c948b614f158b792c15b85cf0094af1dcca516ec3a",
+   "inBundle": true
+  },
+  {
+   "path": "config/curios-client.toml",
+   "size": 706,
+   "sha256": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc",
+   "inBundle": true
+  },
+  {
+   "path": "config/curios-common.toml",
+   "size": 161,
+   "sha256": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea",
+   "inBundle": true
+  },
+  {
+   "path": "config/dreamsmenu-cutscene.json",
+   "size": 174,
+   "sha256": "a913d3c82b40412059f1a6d0fd3f173119045aa151c4987fa966044bdd811c55",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/custom_skin.cfg",
+   "size": 610,
+   "sha256": "31c38f40385a7d7da9a30b04ae991b0c4837848e35e0c7ff1007326d495bc390",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/dialog_client.cfg",
+   "size": 280,
+   "sha256": "614d488b31c32debf5486426808b3803d5330e22355a8d2d3ec4dabdbab72101",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/dialog_options.cfg",
+   "size": 476,
+   "sha256": "e95f503d247b4ab8448534073e0f635ed39a6f5ba7b14a7876ca7ed2737e3893",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/highlight_client.cfg",
+   "size": 192,
+   "sha256": "c7c3473fa5695396cdb9c60d49672e014cd4a753defd1651adcffdf5d5e9c3b7",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/name_tag_client.cfg",
+   "size": 465,
+   "sha256": "8775459919038c1a7866a1d1c939d8f573918209565fb98a4341d1ec2aa42919",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/npc_base.cfg",
+   "size": 571,
+   "sha256": "cbcd2b138a4d2fede988269a970817d3015f01819ae0e14edc170332ec73bd04",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/preset/humanoid/bobbybackrooms.npc.nbt",
+   "size": 3190,
+   "sha256": "64072e3a67888fa9064765d0581af0e521c3479c59db851a7a90e6b89ce1e9be",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/preset/humanoid/fuzeiii.npc.nbt",
+   "size": 3348,
+   "sha256": "25b36f37ba5e31196a2923ae4f0e26121bf48d4bd061107fae481917d1b9f11d",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/preset/humanoid/michaelafton.npc.nbt",
+   "size": 3134,
+   "sha256": "65d134f652c5ce1aa16912acf6e66612094b54a8caa0f8e6a749c8b844800a6b",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/preset/humanoid/modiftrader.npc.nbt",
+   "size": 2751,
+   "sha256": "51b0a74989e59d6f87200e02645691e82685a4eac4d958444d0ca385958e4fef",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/remote_texture.cfg",
+   "size": 247,
+   "sha256": "c5b0f283d37ca08c2573c24a38f8453f7b638ae1a884c12a72266451d7fc239c",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/render_entity_type_support.cfg",
+   "size": 34627,
+   "sha256": "d05fa25910d6b395d139783b9c110a84987cecd6e4aa867467bd96eaf1c3754f",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/security.cfg",
+   "size": 4431,
+   "sha256": "3fa8aa1c4f1342975f2f6a32bef192c485be88c9e79dd7168de4c21fa1067a47",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/allay/allay_template.png",
+   "size": 246,
+   "sha256": "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/cat/cat_template.png",
+   "size": 283,
+   "sha256": "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/chicken/chicken_template.png",
+   "size": 287,
+   "sha256": "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/creeper/creeper_template.png",
+   "size": 255,
+   "sha256": "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
+   "size": 276,
+   "sha256": "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/fairy/fairy_template.png",
+   "size": 434,
+   "sha256": "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/fox/fox_template.png",
+   "size": 335,
+   "sha256": "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+   "size": 360,
+   "sha256": "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+   "size": 384,
+   "sha256": "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/husk/husk_template.png",
+   "size": 531,
+   "sha256": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/illager/illager_template.png",
+   "size": 300,
+   "sha256": "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
+   "size": 451,
+   "sha256": "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/orc/orc_template.png",
+   "size": 521,
+   "sha256": "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/pig/pig_template.png",
+   "size": 270,
+   "sha256": "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/piglin/piglin_template.png",
+   "size": 361,
+   "sha256": "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
+   "size": 259,
+   "sha256": "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/spider/spider_template.png",
+   "size": 308,
+   "sha256": "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/stray/stray_template.png",
+   "size": 531,
+   "sha256": "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/vex/vex_template.png",
+   "size": 247,
+   "sha256": "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/villager/villager_template.png",
+   "size": 357,
+   "sha256": "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
+   "size": 331,
+   "sha256": "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/witch/witch_template.png",
+   "size": 431,
+   "sha256": "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/wolf/wolf_template.png",
+   "size": 321,
+   "sha256": "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/zombie/zombie_template.png",
+   "size": 292,
+   "sha256": "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+   "size": 356,
+   "sha256": "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/spawner_type.cfg",
+   "size": 1186,
+   "sha256": "3e9e9ca9624f8d6b0ce79aa3a2df3aeaddba690c8379fd9ddd97ae575b14d972",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/speech_bubble_client.cfg",
+   "size": 874,
+   "sha256": "b9f4cc286020acd20f1605f00f1a603a130fcabbd9d5baac2627b323c50407c1",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/storage.cfg",
+   "size": 1146,
+   "sha256": "57224a523f6c5e5dffe33bdf875aa6e75a805349fbb611f23a9bd4a22cf3b01d",
+   "inBundle": true
+  },
+  {
+   "path": "config/easy_npc/user_defined_npcs.json",
+   "size": 465,
+   "sha256": "03ebf1e09c95de7cae601b38688ba89a153812ff1a6cf08bdad27913e977c016",
+   "inBundle": true
+  },
+  {
+   "path": "config/embeddium-mixins.properties",
+   "size": 269,
+   "sha256": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+   "inBundle": true
+  },
+  {
+   "path": "config/essential-mod-partner/config.json",
+   "size": 27,
+   "sha256": "e409f92619cb0e049efdabd1cb32a4104cb267e5b0fe13d052385f6ab453f90b",
+   "inBundle": true
+  },
+  {
+   "path": "config/farmersdelight-client.toml",
+   "size": 478,
+   "sha256": "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11",
+   "inBundle": true
+  },
+  {
+   "path": "config/farmersdelight-common.toml",
+   "size": 3930,
+   "sha256": "459c4d9fcf137f0533da3280349f2abe51510497632130cbc23507dd121b1bd8",
+   "inBundle": true
+  },
+  {
+   "path": "config/flashlightmod-client.toml",
+   "size": 5415,
+   "sha256": "291b42fc414b68ed0c5c70f579fdc2300eb7aee6bc0f3cb6b04b8bf348f5480a",
+   "inBundle": true
+  },
+  {
+   "path": "config/flashlightmod-common.toml",
+   "size": 731,
+   "sha256": "ba20d30bb0243e663cabc59f9c01659d810e72ae34c1c374262d17c7da7e1471",
+   "inBundle": true
+  },
+  {
+   "path": "config/fml.toml",
+   "size": 1149,
+   "sha256": "861315e8f2389a1e14dbb9715bb497c99ce4b5cf6d7185b3f0163ceb53dce229",
+   "inBundle": true
+  },
+  {
+   "path": "config/fnafmodEntityConfigs.toml",
+   "size": 391,
+   "sha256": "a1acb19b33868741de638a1a949102d44a2e03822f6d100b23825fae2ae707d4",
+   "inBundle": true
+  },
+  {
+   "path": "config/forge-client.toml",
+   "size": 1628,
+   "sha256": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+   "inBundle": true
+  },
+  {
+   "path": "config/framedblocks-client.toml",
+   "size": 5520,
+   "sha256": "973a9e319c877b509ba81b548700217034d7d3c75c242ec6673ce004abfcf6cb",
+   "inBundle": true
+  },
+  {
+   "path": "config/framedblocks-common.toml",
+   "size": 93,
+   "sha256": "3df7937868159c8c2570d09c9ef9e0a1127dfbab70c3404c8fd069c7390d39ff",
+   "inBundle": true
+  },
+  {
+   "path": "config/gravestone-client.toml",
+   "size": 217,
+   "sha256": "0f7657373c8cccc3e9f11a79533c0c85c84e68762b65e5c6f9728ca9226873d3",
+   "inBundle": true
+  },
+  {
+   "path": "config/gravestonecurioscompat-common.toml",
+   "size": 591,
+   "sha256": "d40f5e4c430f5260e1f38e6096741548db37dbcf18a49f158d64a46515bde92d",
+   "inBundle": true
+  },
+  {
+   "path": "config/handyphone-server.json",
+   "size": 7760,
+   "sha256": "6c97896a76b0cc2598b8d34d02b79cd526114edbfb61d145b00a8c20edd330b4",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire-client.toml",
+   "size": 321,
+   "sha256": "a4dcf9cc2e7f541fe73ee2f9780694cb8e9c7738a0a06e2a456453c3a47a8b9d",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire-common.toml",
+   "size": 15912,
+   "sha256": "f4f30bb8fc7e695be65bad46edf7233faa1d45ab92dd052a7e6891f0e0b97aa4",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/amphithere_biomes.json",
+   "size": 767,
+   "sha256": "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/cockatrice_biomes.json",
+   "size": 907,
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/cyclops_cave_biomes.json",
+   "size": 610,
+   "sha256": "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/deathworm_biomes.json",
+   "size": 1369,
+   "sha256": "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/desert_myrmex_biomes.json",
+   "size": 1369,
+   "sha256": "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/fire_dragon_biomes.json",
+   "size": 2113,
+   "sha256": "0366d55cbee86bf899cd68bee919b8b07f0925a44943a1fab08ffb89505fbeb7",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/fire_dragon_cave_biomes.json",
+   "size": 2113,
+   "sha256": "0366d55cbee86bf899cd68bee919b8b07f0925a44943a1fab08ffb89505fbeb7",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/fire_dragon_skeleton_biomes.json",
+   "size": 1369,
+   "sha256": "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/fire_lily_biomes.json",
+   "size": 277,
+   "sha256": "0a1b2ea4da236463e214dd7eed0a7837df420c3957ad61434d65995111a67b9a",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/forest_troll_biomes.json",
+   "size": 255,
+   "sha256": "071e4cf9db64d5771b17d2487d8229562311c584ce56a824abb478f2cc00a911",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/frost_lily_biomes.json",
+   "size": 624,
+   "sha256": "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/gorgon_temple_biomes.json",
+   "size": 610,
+   "sha256": "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/graveyard_biomes.json",
+   "size": 467,
+   "sha256": "44810e5361d38ad87b5028ffaf139832bcbce16c55898de796e79dd86b99d7ab",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippocampus_biomes.json",
+   "size": 254,
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_biomes.json",
+   "size": 855,
+   "sha256": "8a199a14a2abf91b76855781bd37ed146491e896fd05ba714a806bc47b2c1657",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_black_biomes.json",
+   "size": 279,
+   "sha256": "c482e650dee2fc71d0ba8726ebea20d78b9e345865449c57d5717ed55af05b37",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_brown_biomes.json",
+   "size": 486,
+   "sha256": "a05e7cbe7541bff74314da9b23976b072e727387185840645e60f5eb98e989be",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_chestnut_biomes.json",
+   "size": 601,
+   "sha256": "88466c293acef0b7725de96c7d21747948769d2e6b33e952d4c204472c898ecd",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_creamy_biomes.json",
+   "size": 286,
+   "sha256": "dd16c76d368fd696927c4d5b5cee80f682c0e7fe057af1a93e6cc9059b5abaab",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_dark_brown_biomes.json",
+   "size": 1050,
+   "sha256": "a77dad8b397928fb3b1d9b249b586b8103f866790d215b9bed549add0fa6f3db",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_gray_biomes.json",
+   "size": 418,
+   "sha256": "dbb0b4d04fe34c05a26f26df87d21967a4f6090670cfd6194e6de9badf254a1b",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hippogryph_white_biomes.json",
+   "size": 1249,
+   "sha256": "172c79ed677b97663434c8bd90311802556489bcb8afb5fe246f5c8cac840ea4",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/hydra_cave_biomes.json",
+   "size": 747,
+   "sha256": "ae56c23cf566a2fd020dfa6dd2acbbc4ca7770ee98223fd293b0bd0290fd816a",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/ice_dragon_biomes.json",
+   "size": 534,
+   "sha256": "31c08e6b056b55ed9afc91ab57f11c8e0806f9d5859886445de0acf5fd35035b",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/ice_dragon_cave_biomes.json",
+   "size": 534,
+   "sha256": "31c08e6b056b55ed9afc91ab57f11c8e0806f9d5859886445de0acf5fd35035b",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/ice_dragon_skeleton_biomes.json",
+   "size": 624,
+   "sha256": "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/jungle_myrmex_biomes.json",
+   "size": 767,
+   "sha256": "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/lightning_dragon_biomes.json",
+   "size": 1748,
+   "sha256": "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/lightning_dragon_cave_biomes.json",
+   "size": 1748,
+   "sha256": "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/lightning_dragon_skeleton_biomes.json",
+   "size": 907,
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/lightning_lily_biomes.json",
+   "size": 907,
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/mausoleum_biomes.json",
+   "size": 728,
+   "sha256": "183480a63bca5a487b31b28b0ec742fb21f3115a6a1de2f38f0f6daf81d46e3e",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/mountain_troll_biomes.json",
+   "size": 486,
+   "sha256": "a05e7cbe7541bff74314da9b23976b072e727387185840645e60f5eb98e989be",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/ore_gen_biomes.json",
+   "size": 145,
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/pixie_village_biomes.json",
+   "size": 2194,
+   "sha256": "f363deb6b29d728bacaaf301fa456a393f8ce0498bde963884368956eb42ffdb",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/sapphire_gen_biomes.json",
+   "size": 624,
+   "sha256": "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/sea_serpent_biomes.json",
+   "size": 254,
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/siren_biomes.json",
+   "size": 254,
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/snowy_troll_biomes.json",
+   "size": 250,
+   "sha256": "7b0d7d7459b06d0f5a01e0d3cb803d534f9b654ad3b4d9e336f0f50fbe06f4d7",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/stymphalian_bird_biomes.json",
+   "size": 747,
+   "sha256": "ae56c23cf566a2fd020dfa6dd2acbbc4ca7770ee98223fd293b0bd0290fd816a",
+   "inBundle": true
+  },
+  {
+   "path": "config/iceandfire/wandering_cyclops_biomes.json",
+   "size": 632,
+   "sha256": "46fb4b80eb9d9667223509ea17aa4b5aa65851f3cb09c09886d6b9dde1a63601",
+   "inBundle": true
+  },
+  {
+   "path": "config/integrated_lucky_blocks-common.toml",
+   "size": 749,
+   "sha256": "ec487c9c8fb9e69bfa9d223c0b3178f209d0f394377f961129b4dc022d87d2ca",
+   "inBundle": true
+  },
+  {
+   "path": "config/ironfurnaces-client.toml",
+   "size": 7308,
+   "sha256": "7a0f4bf61eccfebf18729b71053a8395341985e5d8f2d86190d2ee8d71766e6a",
+   "inBundle": true
+  },
+  {
+   "path": "config/ironfurnaces.toml",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "inBundle": true
+  },
+  {
+   "path": "config/jade/hide-blocks.json",
+   "size": 191,
+   "sha256": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b",
+   "inBundle": true
+  },
+  {
+   "path": "config/jade/hide-entities.json",
+   "size": 325,
+   "sha256": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3",
+   "inBundle": true
+  },
+  {
+   "path": "config/jade/jade.json",
+   "size": 974,
+   "sha256": "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4",
+   "inBundle": true
+  },
+  {
+   "path": "config/jade/plugins.json",
+   "size": 2476,
+   "sha256": "236247e3c55d443ff156e395ff581d5387ea7d10f955290aef3814013d4e26a3",
+   "inBundle": true
+  },
+  {
+   "path": "config/jade/sort-order.json",
+   "size": 1874,
+   "sha256": "332e0888909b9ebb718294fa497f2545d636840ba3e9b42d4c1f426f64af225f",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/blacklist.json",
+   "size": 19,
+   "sha256": "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/client/default/jei-client.ini",
+   "size": 16999,
+   "sha256": "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/client/default/jei-colors.ini",
+   "size": 1655,
+   "sha256": "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/client/default/jei-debug.ini",
+   "size": 1174,
+   "sha256": "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/client/default/jei-mod-id-format.ini",
+   "size": 863,
+   "sha256": "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/client/recipe-category-sort-order.ini",
+   "size": 2565,
+   "sha256": "690347eab5e7d7a1b5d4062c1133511d3274faab87daf318b13506ccd2de4fbc",
+   "inBundle": true
+  },
+  {
+   "path": "config/jei/server/world/default/jei-server.ini",
+   "size": 760,
+   "sha256": "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2",
+   "inBundle": true
+  },
+  {
+   "path": "config/jmsharedmaps-common.toml",
+   "size": 371,
+   "sha256": "02d8c3b503052b75e451ae7b35bd65452b4c8953a5edbe5c2f402c624afe6891",
+   "inBundle": true
+  },
+  {
+   "path": "config/lootintegrations.json",
+   "size": 968,
+   "sha256": "7aa9af0a8889f5b1d50759dace16f8d64ea5773401ab4db0487300cb754e6c5d",
+   "inBundle": true
+  },
+  {
+   "path": "config/lrtactical-client.toml",
+   "size": 199,
+   "sha256": "4e6a04bad1226d0691f13d43adca9ba261c9237305f1f6757f08040a678b448e",
+   "inBundle": true
+  },
+  {
+   "path": "config/lrtactical-common.toml",
+   "size": 360,
+   "sha256": "bbc36c3d894b632e919513f30373a90a9ea1db9ee4f7651d69393f863726b779",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/bow_drops.txt",
+   "size": 4120,
+   "sha256": "ddf3cb781296513bf79d62b84ead9a95dafba0340b0c39cfd93dfe3f40c4a7d0",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/drops.txt",
+   "size": 26834,
+   "sha256": "7027ebaaa56464b6ceff6ca557ee375405a744a5b2f36e201b532aeabfedbbb9",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/luck_crafting.txt",
+   "size": 341,
+   "sha256": "ec439b5dd67cf3cf9ba83d6705d739f84d2612d7f3fe6ea7d723dfb93dd29086",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/natural_gen.txt",
+   "size": 1100,
+   "sha256": "eeb5f56010efd1d0203241833e5ba1a854785e1353f6893f82631e709b840bb3",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/potion_drops.txt",
+   "size": 5828,
+   "sha256": "af78766d3e0ee878487a594000caa634f70c097c2c38243db4e6682befd8d077",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/properties.txt",
+   "size": 27,
+   "sha256": "8d7a0e2c130c1678fc0c859e2680f46f768f805b686c606f40d9c81119969e1d",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures.txt",
+   "size": 1944,
+   "sha256": "e4526a8cb22af53dd7c471c332adc228b5d264141e8b6da08905e0abaf643640",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/acropolis.nbt",
+   "size": 843,
+   "sha256": "5e136427c75db64511ab84cd0a7a58fc37db9e9725f64085c5da6aa1dd59a6f5",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/bedrock_problem.luckystruct",
+   "size": 203,
+   "sha256": "f054e1d963b3abb46742e1f46145e93c349cc95ea26b3a635a92f7b673859a1e",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/bouncing_castle.nbt",
+   "size": 472,
+   "sha256": "9c00aab50ca316f6066c5cc2293a7dab86173ad04a32c1312df50d80ce4bd6b0",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/cage.nbt",
+   "size": 438,
+   "sha256": "3b2b5277dc1f9f906714fc405e047c90605fc82a257fe980ee20ba00f6013bc5",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/cage_sign.luckystruct",
+   "size": 171,
+   "sha256": "6086228ef25d7cc1b41ecbd432a2826d43c2e226b216247cf9781d1ebf891f30",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/drill_hole.nbt",
+   "size": 1094,
+   "sha256": "658b12a93c069668e581ac13fe332cd42291f06d12ff166d2f402adededac2e8",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/break_stage_1.nbt",
+   "size": 1273,
+   "sha256": "8490f4fe901d63366b44886782700378b79645e6d844a57cd4b7e4d12ad50716",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/break_stage_2.nbt",
+   "size": 1325,
+   "sha256": "477c1ce5b266620809054b428e02bc5e53cfce0733252831977158bb65984b21",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/break_stage_3.nbt",
+   "size": 1382,
+   "sha256": "876789d8e8366e69547f112f23eb7f89ce17c1dbe68cf8b088332abce150da45",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/break_stage_4.nbt",
+   "size": 1404,
+   "sha256": "8b397aa541694cbb8066ad341bbb528059f17c698620c12aa9e1ecee71920094",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/break_stage_5.nbt",
+   "size": 1421,
+   "sha256": "e00bae7734037131dcb28160987b263e194b0d5ce580d6695a63c23f9f26c2cb",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/lucky_block.nbt",
+   "size": 1475,
+   "sha256": "d11e5d1f27f2382ae7937f20efe85bc4e73462e4a4d63f63d53ebe70ecfba42f",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/lucky_block_inner_bad.luckystruct",
+   "size": 627,
+   "sha256": "489c92f17e1f0558b78374f2c22c614a600acdeba791e8c28d101207e5587d0f",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/giant_blocks/lucky_block_inner_good.luckystruct",
+   "size": 858,
+   "sha256": "166c424e20f7fd272ba5b82f5eec9cee9a3bcbd3bfa333973154717b41357ccc",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_buildings/fort.nbt",
+   "size": 418,
+   "sha256": "d7508662df71d792d99ce102df3c2f3bcfb0134dd2d8537f85e4991b053e0cd0",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_buildings/fort_inner.luckystruct",
+   "size": 190,
+   "sha256": "40d6aee70963dd1fd1e49be370cf3e87297fd915f749c3c5cb8676a251b15a55",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_buildings/temple.nbt",
+   "size": 989,
+   "sha256": "ce56ebe08b36b2bda8b5ba5525b70c012ae0843ca19db929b84501394008cd24",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_buildings/temple_inner.luckystruct",
+   "size": 334,
+   "sha256": "540cb490b97f11516ec7b8b3067feb26852787188a3e5c36ed2b35d61c814f2c",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_choice_left.luckystruct",
+   "size": 264,
+   "sha256": "8b2a5516866b89709c20fe500ead827f655badee2323320c59a2d2447e441741",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/lucky_choice_right.luckystruct",
+   "size": 264,
+   "sha256": "c0cb8d97a8e982b64ddef66246be686017c022b5b2f6f96ceda7db61f3dedbb4",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/meteor.nbt",
+   "size": 731,
+   "sha256": "5cda6b3787ddc029f68c2e54c7c4b6ed0250b744aeffc710d11bff2ae59f2c61",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/water_cage.nbt",
+   "size": 283,
+   "sha256": "b3bfa825c973b8454d807f18743ef7df023ffc1d20ddc8dc44026ead5602a7a2",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/structures/wishing_well.nbt",
+   "size": 551,
+   "sha256": "94584ed24b40d0ba72189993c25bb05c152980893c0e9a6a1afdd56ef82c780b",
+   "inBundle": true
+  },
+  {
+   "path": "config/lucky/1.20.1-13.0-forge/sword_drops.txt",
+   "size": 2589,
+   "sha256": "4d7541b1485762b5ec2fcce926032ca43681ef67dc725383ce84ff823b14ef49",
+   "inBundle": true
+  },
+  {
+   "path": "config/management_wanted-client.toml",
+   "size": 237,
+   "sha256": "a0490e26723a5d202e886c31f200c9de46c91dfff2f2edcf582501148493a52b",
+   "inBundle": true
+  },
+  {
+   "path": "config/mbackrooms/Mbackrooms-Config-Common.toml",
+   "size": 2378,
+   "sha256": "5dc2db2b5871d79096164a5e2f3c11ce1d9ec97e09377bd5759a33243a7189fe",
+   "inBundle": true
+  },
+  {
+   "path": "config/mbackrooms/mbackrooms_cardboard_loot.json",
+   "size": 3739,
+   "sha256": "ba0b56b50d20cc49fb9f57a3a70c01726edd25640451b069f2f4c68abfae619e",
+   "inBundle": true
+  },
+  {
+   "path": "config/mbackrooms/mbackrooms_pools_crate_loot.json",
+   "size": 2027,
+   "sha256": "b4aec92d7adbb5255adfe59d4f740def783c96608eaccc7d73b2bb40af8bcf00",
+   "inBundle": true
+  },
+  {
+   "path": "config/mezz_config/client/default/settings.ini",
+   "size": 1452,
+   "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249",
+   "inBundle": true
+  },
+  {
+   "path": "config/mowziesmobs-client.toml",
+   "size": 984,
+   "sha256": "b2ed15f55eb1b57f7e1b4a81b99edd02d98d9000d319d72d73caae13e5fc4cc4",
+   "inBundle": true
+  },
+  {
+   "path": "config/mowziesmobs-common.toml",
+   "size": 35974,
+   "sha256": "e1add6dce3cbd2d1b49536ccc3309e00a09455bd12d85a9dd6717529cdbdfcc7",
+   "inBundle": true
+  },
+  {
+   "path": "config/mtsconfigclient.json",
+   "size": 33932,
+   "sha256": "1dfe8959043068fd64635700c8c3768021375787a2d36eca08403ecdad3ce6d2",
+   "inBundle": true
+  },
+  {
+   "path": "config/mtscraftingoverrides.json",
+   "size": 913,
+   "sha256": "553c1bdae069cce18466af1cef7888677652cdaf316ac1d785ec4e6ce6a945d2",
+   "inBundle": true
+  },
+  {
+   "path": "config/mtsexternaldamageoverrides.json",
+   "size": 1021,
+   "sha256": "d14ed4012d852d3addf8cdaa3f2e4828a7c21a2b2d4b04c1f4bf25c514890448",
+   "inBundle": true
+  },
+  {
+   "path": "config/securitycraft-client.toml",
+   "size": 1951,
+   "sha256": "b389265c37589ce6ff1581890fd2c0766b6477e223447a9670ba153008d331e1",
+   "inBundle": true
+  },
+  {
+   "path": "config/simplebedrockmodel-client.toml",
+   "size": 180,
+   "sha256": "b37982e0286a75e47ba11061f60d5cd721494e82603d5c1eb89714e1f77f180c",
+   "inBundle": true
+  },
+  {
+   "path": "config/skilltree-client.toml",
+   "size": 95,
+   "sha256": "1d040dc05c4a0b196482ac84ecb402e4f0f93cf90c55967fd9ca3524b2cfcd1c",
+   "inBundle": true
+  },
+  {
+   "path": "config/sophisticatedbackpacks-common.toml",
+   "size": 122,
+   "sha256": "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506",
+   "inBundle": true
+  },
+  {
+   "path": "config/sophisticatedcore-client.toml",
+   "size": 478,
+   "sha256": "3175ac14ac1da55ba706d1f0321c0b5620cd968a381e60323b283778e7b6d9e6",
+   "inBundle": true
+  },
+  {
+   "path": "config/sophisticatedcore-common.toml",
+   "size": 134,
+   "sha256": "e4ab452d5368aa579fbe09885ed7303d35acf78a2a160d89315a1d0c1e93f906",
+   "inBundle": true
+  },
+  {
+   "path": "config/sophisticatedstorage-client.toml",
+   "size": 652,
+   "sha256": "774beb562a978d21af3500be1dd09b50c781ba1a7ed76a8a2dcf29eedce808d3",
+   "inBundle": true
+  },
+  {
+   "path": "config/sophisticatedstorage-common.toml",
+   "size": 334,
+   "sha256": "a3bd79563905943af9e1b6c8e1e164b119d988a1cf7aa256944b1570d463499f",
+   "inBundle": true
+  },
+  {
+   "path": "config/storagedrawers-client.toml",
+   "size": 941,
+   "sha256": "4c4880cbb9c0cd43cba00ce28519867e27468afaea353312d9af1a1a68d2b2c8",
+   "inBundle": true
+  },
+  {
+   "path": "config/storagedrawers-common.v2.toml",
+   "size": 17930,
+   "sha256": "2766cd692f14f4ec2a5e9a866da98cda1eedc8280ef18759cb3152dec7e089a9",
+   "inBundle": true
+  },
+  {
+   "path": "config/tacz-client.toml",
+   "size": 6077,
+   "sha256": "f26cabffcc843e060f5d11b746e85a48d6365015ef6b3772d4a639c549793ce8",
+   "inBundle": true
+  },
+  {
+   "path": "config/tacz-common.toml",
+   "size": 3730,
+   "sha256": "1fecd7a30826575080e6a9270e7aedf6db991837922b6fbfce46a75a586c7ebf",
+   "inBundle": true
+  },
+  {
+   "path": "config/terrablender.toml",
+   "size": 552,
+   "sha256": "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014",
+   "inBundle": true
+  },
+  {
+   "path": "config/twilightforest-client.toml",
+   "size": 1565,
+   "sha256": "7df74722394aa6f9b662317ad4840fc9b0a2e11c394ef6da2b3d9eabb62808d3",
+   "inBundle": true
+  },
+  {
+   "path": "config/twilightforest-common.toml",
+   "size": 7758,
+   "sha256": "2d8051f2d41dd6ee7b9e6570e84cd18a3e2d013c0890c95c0b66e7ecce0346b8",
+   "inBundle": true
+  },
+  {
+   "path": "config/voicechat-client.toml",
+   "size": 94,
+   "sha256": "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5",
+   "inBundle": true
+  },
+  {
+   "path": "config/voicechat_spells-client.toml",
+   "size": 1213,
+   "sha256": "a2d71966d5d753c516a839f1d8d0749ab7dc540c524e84f61281f47821d3b551",
+   "inBundle": true
+  },
+  {
+   "path": "config/voicechat_spells-common.toml",
+   "size": 1333,
+   "sha256": "eb043921021e4248494b5d88c71e9cdf3d8d7706913f0bbb35b62e8b09f8b123",
+   "inBundle": true
+  },
+  {
+   "path": "config/waystones-common.toml",
+   "size": 6956,
+   "sha256": "4cf1d13d8827bcdce75acadb1f3ea24732fd6fa6575ec8a261a37b21c481674d",
+   "inBundle": true
+  },
+  {
+   "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "size": 19499,
+   "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+   "url": "https://edge.forgecdn.net/files/7612/291/AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "name": "AttributeFix"
+  },
+  {
+   "path": "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+   "size": 21800460,
+   "sha256": "c587b49931e62f89c2673936a5e7269c6daabb713dbcc30813cb0f76da37e01d",
+   "url": "https://edge.forgecdn.net/files/4617/259/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+   "name": "Biomes O' Plenty"
+  },
+  {
+   "path": "mods/Buddycards-1.20.1-4.3.2.jar",
+   "size": 2132726,
+   "sha256": "23d1f8f9d068216b8310bbedd78abc7dcc38ea9107c17b649465dba6bcdb8adb",
+   "url": "https://edge.forgecdn.net/files/8515/852/Buddycards-1.20.1-4.3.2.jar",
+   "name": "Buddycards"
+  },
+  {
+   "path": "mods/Explorify-v1.6.6.mod.jar",
+   "size": 775401,
+   "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
+   "url": "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar",
+   "name": "Explorify – Dungeons \u0026 Structures"
+  },
+  {
+   "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+   "size": 3311051,
+   "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+   "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar",
+   "name": "Farmer's Delight"
+  },
+  {
+   "path": "mods/Flashier Flashlights 1.2.0.jar",
+   "size": 3574595,
+   "sha256": "670e0d33ea12b4c6ac3129bf027cf19c038cc7aaf31cae7eacdbc1f27b04cc63",
+   "url": "https://cdn.modrinth.com/data/2SOPUyLT/versions/idDIE0HV/Flashier%20Flashlights%201.2.0.jar",
+   "name": "Flashier Flashlights"
+  },
+  {
+   "path": "mods/FramedBlocks-9.4.3.jar",
+   "size": 4251314,
+   "sha256": "58f4a8d8fb759a9db8754d83461df1b7b2e94426888259286d3acc316e6c6589",
+   "url": "https://edge.forgecdn.net/files/7386/520/FramedBlocks-9.4.3.jar",
+   "name": "FramedBlocks"
+  },
+  {
+   "path": "mods/Immersive-Vehicles-1.20.1-25.0.0.jar",
+   "size": 6856128,
+   "sha256": "8205be492cb27899a72f802f8f402a0296f5c876e6b9b3a3ea350e1c413a9684",
+   "url": "https://edge.forgecdn.net/files/10155/457/Immersive-Vehicles-1.20.1-25.0.0.jar",
+   "name": "Immersive Vehicles (MTS)"
+  },
+  {
+   "path": "mods/Incendium_1.20.x_v5.3.5.jar",
+   "size": 4638945,
+   "sha256": "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75",
+   "url": "https://edge.forgecdn.net/files/5351/562/Incendium_1.20.x_v5.3.5.jar",
+   "name": "Incendium"
+  },
+  {
+   "path": "mods/Jade-1.20.1-Forge-11.13.4.jar",
+   "size": 553523,
+   "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+   "url": "https://edge.forgecdn.net/files/10373/603/Jade-1.20.1-Forge-11.13.4.jar",
+   "name": "Jade 🔍"
+  },
+  {
+   "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+   "size": 91754,
+   "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c",
+   "url": "https://edge.forgecdn.net/files/8203/724/JadeAddons-1.20.1-Forge-5.5.1.jar",
+   "name": "Jade Addons (Neo/Forge)"
+  },
+  {
+   "path": "mods/L_Enders_Cataclysm-3.31.jar",
+   "size": 73916104,
+   "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+   "url": "https://edge.forgecdn.net/files/8246/47/L_Enders_Cataclysm-3.31.jar",
+   "name": "L_Ender 's Cataclysm"
+  },
+  {
+   "path": "mods/MTS-Official-Pack-1.20.1-V30.jar",
+   "size": 71293573,
+   "sha256": "aac46a9aa9a30009ab010391faf11e5fc1a5a22456cc01d67b54dd2fb590284f",
+   "url": "https://edge.forgecdn.net/files/10156/199/MTS-Official-Pack-1.20.1-V30.jar",
+   "name": "Immersive Vehicles (MTS/IV) - Official Content Pack - [OCP] - Planes, Cars, Helicopters \u0026 More!"
+  },
+  {
+   "path": "mods/PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar",
+   "size": 2154602,
+   "sha256": "dc16e0695711d098d8b80addf7220ed46c5526a429efbcbcc12f1b739c8446e6",
+   "url": "https://edge.forgecdn.net/files/8483/796/PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar",
+   "name": "Passive Skill Trees"
+  },
+  {
+   "path": "mods/Psychadelic-Chemistry_1.20.1-2.2.jar",
+   "size": 72964331,
+   "sha256": "b326ec8bcc373a4ecfb8426d3befe5e42f2e58fd225978895394f5f9cd936f53",
+   "url": "https://edge.forgecdn.net/files/8468/928/Psychadelic-Chemistry_1.20.1-2.2.jar",
+   "name": "Psychedelic Drug Chemistry"
+  },
+  {
+   "path": "mods/StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "size": 1205432,
+   "sha256": "5b9fc30a0c7988292bf169ce4a1379f304c97cda3fc7a226d98c2faeac0c07b8",
+   "url": "https://edge.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "name": "Storage Drawers"
+  },
+  {
+   "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "size": 107532,
+   "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+   "url": "https://edge.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "name": "TerraBlender (Forge)"
+  },
+  {
+   "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+   "size": 370524,
+   "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+   "url": "https://edge.forgecdn.net/files/5769/971/YungsApi-1.20-Forge-4.0.6.jar",
+   "name": "YUNG's API (Forge/NeoForge)"
+  },
+  {
+   "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "size": 792381,
+   "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+   "url": "https://edge.forgecdn.net/files/5271/360/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "name": "YUNG's Better Dungeons (Forge/NeoForge)"
+  },
+  {
+   "path": "mods/[1.20.1] SecurityCraft v1.10.2.1.jar",
+   "size": 4995865,
+   "sha256": "f7c637b291cccd2c4a4f94048a6d08a48065c0618fec03043d6f9e15af27948a",
+   "url": "https://edge.forgecdn.net/files/8336/490/%5B1.20.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+   "name": "Security Craft"
+  },
+  {
+   "path": "mods/ad_astra-forge-1.20.1-1.15.21.jar",
+   "size": 7508773,
+   "sha256": "d84dc1182b4c570d955df67b80703dc058ce944c7d9b0702e3577934c96d864c",
+   "url": "https://edge.forgecdn.net/files/8833/730/ad_astra-forge-1.20.1-1.15.21.jar",
+   "name": "Ad Astra"
+  },
+  {
+   "path": "mods/advancednetherite-forge-2.1.3-1.20.1.jar",
+   "size": 522473,
+   "sha256": "ed5098d62b7af9205b2b326a96fd8c02c99a77c6a35dad641a7ecfaaccaa66ff",
+   "url": "https://edge.forgecdn.net/files/5401/35/advancednetherite-forge-2.1.3-1.20.1.jar",
+   "name": "Advanced Netherite (Forge / NeoForge)"
+  },
+  {
+   "path": "mods/aether-1.20.1-1.5.2-neoforge.jar",
+   "size": 39746319,
+   "sha256": "5cb64ab1f27e78e8338fe67f9c766578904aad9bc1f8bcc90f306ea52aea3fc5",
+   "url": "https://edge.forgecdn.net/files/6134/920/aether-1.20.1-1.5.2-neoforge.jar",
+   "name": "The Aether"
+  },
+  {
+   "path": "mods/alexscaves-2.0.2.jar",
+   "size": 74871657,
+   "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+   "url": "https://edge.forgecdn.net/files/5848/216/alexscaves-2.0.2.jar",
+   "name": "Alex's Caves"
+  },
+  {
+   "path": "mods/alexsdelight-1.5.jar",
+   "size": 55398,
+   "sha256": "439da92c904959e805c2237ebda9e96db60870dd3b58b4b402547d494fa0057a",
+   "url": "https://edge.forgecdn.net/files/5028/450/alexsdelight-1.5.jar",
+   "name": "Alex's Delight"
+  },
+  {
+   "path": "mods/alexsmobs-1.22.9.jar",
+   "size": 26350793,
+   "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+   "url": "https://edge.forgecdn.net/files/5698/791/alexsmobs-1.22.9.jar",
+   "name": "Alex's Mobs"
+  },
+  {
+   "path": "mods/amwplushies-forge-1.20.1-4.4.0.jar",
+   "size": 6451548,
+   "sha256": "5c1e5da3e1da680297b05604c5d15c273804fd6f154579c58563b4843d906377",
+   "url": "https://edge.forgecdn.net/files/6675/277/amwplushies-forge-1.20.1-4.4.0.jar",
+   "name": "A Man With Plushies - AMWPlushies"
+  },
+  {
+   "path": "mods/baguettelib-1.20.1-Forge-2.0.9.jar",
+   "size": 62308,
+   "sha256": "5054c238507bbae87ba449454cb4648ad5f2032044610f7064f3b02ff1191d23",
+   "url": "https://edge.forgecdn.net/files/10406/610/baguettelib-1.20.1-Forge-2.0.9.jar",
+   "name": "BaguetteLib"
+  },
+  {
+   "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+   "size": 561741,
+   "sha256": "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3",
+   "url": "https://edge.forgecdn.net/files/8969/708/balm-forge-1.20.1-7.3.44.jar",
+   "name": "Balm"
+  },
+  {
+   "path": "mods/block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+   "size": 23963009,
+   "sha256": "8c61087aa483f90861451682519582e03fa76e773d855e35180a8ed3428938bc",
+   "url": "https://edge.forgecdn.net/files/8123/166/block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+   "name": "Bosses'Rise - Epic Souls like boss fights"
+  },
+  {
+   "path": "mods/born-in-chaos-jade-compat-1.0.1.jar",
+   "size": 3652,
+   "sha256": "e96e099d82bdc68014fdd1ce322bce5a09859a1870ede2512113933cdddd3f83",
+   "url": "https://edge.forgecdn.net/files/7910/320/born-in-chaos-jade-compat-1.0.1.jar",
+   "name": "Born in Chaos Jade compat"
+  },
+  {
+   "path": "mods/born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+   "size": 11839865,
+   "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+   "url": "https://edge.forgecdn.net/files/7917/933/born_in_chaos_%5BForge%5D1.20.1_1.7.5.jar",
+   "name": "Born in Chaos"
+  },
+  {
+   "path": "mods/botarium-forge-1.20.1-2.3.4.jar",
+   "size": 157633,
+   "sha256": "470810a364ff4ad4d4fcd4e55798263938fc893970eacecc58e8b741a392b1cf",
+   "url": "https://edge.forgecdn.net/files/5486/70/botarium-forge-1.20.1-2.3.4.jar",
+   "name": "Botarium"
+  },
+  {
+   "path": "mods/carryon-forge-1.20.1-2.1.6.jar",
+   "size": 554941,
+   "sha256": "ab3a34cd004a79315022228c76b9fa748b3de71658243d39599724f580f3443d",
+   "url": "https://edge.forgecdn.net/files/10506/432/carryon-forge-1.20.1-2.1.6.jar",
+   "name": "Carry On"
+  },
+  {
+   "path": "mods/citadel-2.6.3-1.20.1.jar",
+   "size": 3185275,
+   "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+   "url": "https://edge.forgecdn.net/files/7476/570/citadel-2.6.3-1.20.1.jar",
+   "name": "Citadel"
+  },
+  {
+   "path": "mods/citresewn-1.20.1-5.jar",
+   "size": 188383,
+   "sha256": "b7fdf42262e9be2dd599386128ed0383d339dd4b585eea0f73f5bde5f0de5832",
+   "url": "https://edge.forgecdn.net/files/4774/651/citresewn-1.20.1-5.jar",
+   "name": "Forge CIT"
+  },
+  {
+   "path": "mods/connectedglass-1.1.15-forge-mc1.20.1.jar",
+   "size": 1056933,
+   "sha256": "99222f0a21cb4f11992f0cdbd0f75467546f6cce784698358d85f1077d039175",
+   "url": "https://edge.forgecdn.net/files/10624/318/connectedglass-1.1.15-forge-mc1.20.1.jar",
+   "name": "Connected Glass"
+  },
+  {
+   "path": "mods/creeperconfetti-4.3.jar",
+   "size": 267538,
+   "sha256": "dd1f83cf3d5aa9b7e5aeea285387232d86789a4c682fc516e64d984f4ffe7148",
+   "url": "https://edge.forgecdn.net/files/5990/872/creeperconfetti-4.3.jar",
+   "name": "Creeper Confetti"
+  },
+  {
+   "path": "mods/cupboard-1.20.1-4.4.jar",
+   "size": 33441,
+   "sha256": "bfe2ee53fed3204b9731297a5c4e05343562a0369bd53b06e00c45a88b92aafa",
+   "url": "https://edge.forgecdn.net/files/10474/12/cupboard-1.20.1-4.4.jar",
+   "name": "Cupboard"
+  },
+  {
+   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "size": 398066,
+   "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+   "url": "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2B1.20.1.jar",
+   "name": "Curios API"
+  },
+  {
+   "path": "mods/decocraft-3.0.4-1.20.1-slim.jar",
+   "size": 94319937,
+   "sha256": "2a2554293dea4ea47a95d7b0254d699c3c88ac79ce49c70cbebab829e3c5eeac",
+   "url": "https://cdn.modrinth.com/data/IZJSgKZe/versions/K6V6djNF/decocraft-3.0.4-1.20.1-slim.jar",
+   "name": "Decocraft"
+  },
+  {
+   "path": "mods/delightfulbuddycards-1.0.4.jar",
+   "size": 258885,
+   "sha256": "4dda4d4b655a30f5d634939eaadf2b45c2d6de215482b961b0f1f6b4e4ec4d0d",
+   "url": "https://edge.forgecdn.net/files/8502/310/delightfulbuddycards-1.0.4.jar",
+   "name": "Delightful Buddycards"
+  },
+  {
+   "path": "mods/dreamsmenu-forge-1.3.6.jar",
+   "size": 26746293,
+   "sha256": "2c256a1b2d9ab3314e3b088e7758c3bb82947cee5620b9cd98a12f60d2846482",
+   "url": "https://cdn.modrinth.com/data/cSCH7XSD/versions/wGAvjodN/dreamsmenu-forge-1.3.6.jar",
+   "name": "Dreams Menu"
+  },
+  {
+   "path": "mods/dressmycat-forge-1.20.1-1.3.5.jar",
+   "size": 501782,
+   "sha256": "1e07b80202456502e0f3ce5aa6c72eb2ec6e3278363a358d685a1640a3ecfd2d",
+   "url": "https://edge.forgecdn.net/files/10703/986/dressmycat-forge-1.20.1-1.3.5.jar",
+   "name": "Dress My Cat!"
+  },
+  {
+   "path": "mods/drinkbeer-refill-1.20.1-1.0.5.jar",
+   "size": 1520963,
+   "sha256": "9daf9a45b30dca5a8bb09f975d73638304dd61b81b49c8f31dd3d7c138826c5d",
+   "url": "https://edge.forgecdn.net/files/5834/463/drinkbeer-refill-1.20.1-1.0.5.jar",
+   "name": "Drink Beer Refill"
+  },
+  {
+   "path": "mods/easy_npc-forge-1.20.1-7.25.0.jar",
+   "size": 2771649,
+   "sha256": "5a8530dbacd758891cbe0e854c9cb9184d9ef3d1b64ba6c72e1d4e51c262f51e",
+   "url": "https://edge.forgecdn.net/files/10589/703/easy_npc-forge-1.20.1-7.25.0.jar",
+   "name": "Easy NPC: Core"
+  },
+  {
+   "path": "mods/easy_npc_bundle-forge-1.20.1-7.25.0.jar",
+   "size": 24115,
+   "sha256": "d7f817e6b6a3f8b9a229505ce844bea38e7f5382c437a6e18db7fcf9b856097d",
+   "name": "Easy NPC",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/easy-npc/download/10589726"
+  },
+  {
+   "path": "mods/easy_npc_config_ui-forge-1.20.1-7.25.0.jar",
+   "size": 895955,
+   "sha256": "73cd3fa80e28fbdb5ed9b3de2dae10d8a1e5ca1273b9c9df3354fcdf22c2731f",
+   "url": "https://edge.forgecdn.net/files/10589/713/easy_npc_config_ui-forge-1.20.1-7.25.0.jar",
+   "name": "Easy NPC: Config UI"
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "size": 1320675,
+   "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+   "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "name": "Embeddium"
+  },
+  {
+   "path": "mods/fusion-1.3.20-forge-mc1.20.1.jar",
+   "size": 1159206,
+   "sha256": "1b43db9db6598b9bb88aa67e7fdfac182f4da3ffacc18b3c9d6cf9185c1c334b",
+   "url": "https://edge.forgecdn.net/files/10632/467/fusion-1.3.20-forge-mc1.20.1.jar",
+   "name": "Fusion (Connected Textures)"
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+   "size": 1045192,
+   "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+   "url": "https://edge.forgecdn.net/files/9842/853/geckolib-forge-1.20.1-4.8.6.jar",
+   "name": "GeckoLib"
+  },
+  {
+   "path": "mods/gravestone-forge-1.20.1-1.0.35.jar",
+   "size": 317181,
+   "sha256": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85",
+   "url": "https://edge.forgecdn.net/files/7099/725/gravestone-forge-1.20.1-1.0.35.jar",
+   "name": "GraveStone Mod"
+  },
+  {
+   "path": "mods/gravestonecurioscompat-1.20.1-Forge-4.2.1.jar",
+   "size": 22717,
+   "sha256": "bf909cf7fa36605ffd95b4df140360bb22033aade7b6ed28f5d5f3d6096dec99",
+   "url": "https://edge.forgecdn.net/files/9541/635/gravestonecurioscompat-1.20.1-Forge-4.2.1.jar",
+   "name": "Gravestone x Curios API Compat"
+  },
+  {
+   "path": "mods/handyphone-1.8.2-forge-1.20.1.jar",
+   "size": 3720037,
+   "sha256": "694f40a40aab0b1a7d08b23a835dd7fcf6f61e4314c20056eedbaf3c665d7186",
+   "url": "https://edge.forgecdn.net/files/10485/217/handyphone-1.8.2-forge-1.20.1.jar",
+   "name": "Migzu's HandyPhone"
+  },
+  {
+   "path": "mods/iaf_patcher-1.2-all.jar",
+   "size": 191901,
+   "sha256": "a396b74bfa5e29bbd842781c4f49275785f5eef08fdb207398208ddd02370eb4",
+   "url": "https://edge.forgecdn.net/files/6940/339/iaf_patcher-1.2-all.jar",
+   "name": "Ice And Fire Patcher"
+  },
+  {
+   "path": "mods/iceandfire-2.1.13-1.20.1-beta-5.jar",
+   "size": 21854126,
+   "sha256": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82",
+   "url": "https://edge.forgecdn.net/files/5633/453/iceandfire-2.1.13-1.20.1-beta-5.jar",
+   "name": "Ice and Fire: Dragons"
+  },
+  {
+   "path": "mods/integrated_lucky_blocks-1.1.5.jar",
+   "size": 89110,
+   "sha256": "2d3813f2aacf42cae3582f05cbe8d914ccd3829b82d2ea6c4bc1aa015716e7a8",
+   "url": "https://edge.forgecdn.net/files/8109/844/integrated_lucky_blocks-1.1.5.jar",
+   "name": "Integrated Lucky Blocks"
+  },
+  {
+   "path": "mods/ironfurnaces-1.20.1-4.1.8.jar",
+   "size": 612921,
+   "sha256": "e457052522cef1f8644b6929a64eab96de04ce9e6e32a715f1d68d79da26d66b",
+   "url": "https://edge.forgecdn.net/files/7888/952/ironfurnaces-1.20.1-4.1.8.jar",
+   "name": "Iron Furnaces"
+  },
+  {
+   "path": "mods/jadeanimalinfo-forge-1.20.1-1.0.0.jar",
+   "size": 5779,
+   "sha256": "adfe2a85307d0ef9dc0785907350419d620e2261b99250e175fd59a630a07c38",
+   "url": "https://edge.forgecdn.net/files/8822/944/jadeanimalinfo-forge-1.20.1-1.0.0.jar",
+   "name": "Jade Animal Info"
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "size": 6629966,
+   "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+   "url": "https://edge.forgecdn.net/files/9882/487/jei-1.20.1-forge-15.75.0.244.jar",
+   "name": "Just Enough Items (JEI)"
+  },
+  {
+   "path": "mods/jmsharedmaps-1.8-1.20.1-forge.jar",
+   "size": 167194,
+   "sha256": "c7cc3e128cc08375cf844a1eda5799c9680ed8f02fdc289a81ea54a649b80415",
+   "url": "https://edge.forgecdn.net/files/9317/654/jmsharedmaps-1.8-1.20.1-forge.jar",
+   "name": "JourneyMap Shared Maps"
+  },
+  {
+   "path": "mods/journeymap-forge-1.20.1-6.0.10.jar",
+   "size": 4376153,
+   "sha256": "ecb1468260cb8bc47ad58b765168937507c10151c0ea2d567d6068ab5d695638",
+   "url": "https://edge.forgecdn.net/files/10743/978/journeymap-forge-1.20.1-6.0.10.jar",
+   "name": "JourneyMap"
+  },
+  {
+   "path": "mods/journeymap-webmap-forge-1.20.1-1.0.12.jar",
+   "size": 6431002,
+   "sha256": "63dde3e01ab7a9cdbd378c112fea8138d2d47177968ad623898b9066f51f2f07",
+   "url": "https://edge.forgecdn.net/files/8851/661/journeymap-webmap-forge-1.20.1-1.0.12.jar",
+   "name": "JourneyMap Web Map"
+  },
+  {
+   "path": "mods/lionfishapi-3.0.jar",
+   "size": 101931,
+   "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+   "url": "https://edge.forgecdn.net/files/8095/554/lionfishapi-3.0.jar",
+   "name": "Lionfish API"
+  },
+  {
+   "path": "mods/lootintegrations-1.20.1-4.9.jar",
+   "size": 43518,
+   "sha256": "01622870be232b4274311892c6d940d1b04fbe126408be8d19dedb4dc50bb108",
+   "url": "https://edge.forgecdn.net/files/9579/491/lootintegrations-1.20.1-4.9.jar",
+   "name": "Loot Integrations"
+  },
+  {
+   "path": "mods/lootintegrations_iceandfire-1.3.jar",
+   "size": 4748,
+   "sha256": "b8c37a9216f8ad5044c4ef76b422183921e478fbaa9cbe5df0be1d5cfc4f177e",
+   "url": "https://edge.forgecdn.net/files/8914/945/lootintegrations_iceandfire-1.3.jar",
+   "name": "Loot Integrations: Ice and Fire"
+  },
+  {
+   "path": "mods/lucky-block-forge-1.20.1-13.0.jar",
+   "size": 1989566,
+   "sha256": "c101dd326e5ed421d0373eec065054cf5972134f639f3853d35542e77a2e184c",
+   "name": "Lucky Block",
+   "page": "https://www.curseforge.com/minecraft/mc-mods/lucky-block/download/4817267"
+  },
+  {
+   "path": "mods/management_wanted-1.3.3-forge-1.20.1.jar",
+   "size": 140148655,
+   "sha256": "045245c8e805f7c550889f48db39f784f8262f58eb60c9f2b3ed5895b807bb15",
+   "url": "https://edge.forgecdn.net/files/6373/392/management_wanted-1.3.3-forge-1.20.1.jar",
+   "name": "Five Nights at Freddy's: Management Wanted | FNAF MW"
+  },
+  {
+   "path": "mods/management_wanted_fixes-1.0.4.jar",
+   "size": 64328,
+   "sha256": "d662f0ed847875a26e10bb1210326b3f4e595c5bba51324d5ddc860248a00284",
+   "url": "https://cdn.modrinth.com/data/UxA6KeZA/versions/kKBV6k8S/management_wanted_fixes-1.0.4.jar",
+   "name": "Management Wanted 0.3.3 Fixes"
+  },
+  {
+   "path": "mods/mbackrooms-1.4.0.jar",
+   "size": 16241808,
+   "sha256": "562bade0fc1f3055c45c0dcf62446cf6498e843080ded615f5c4a92d7a5ddc52",
+   "url": "https://edge.forgecdn.net/files/6890/920/mbackrooms-1.4.0.jar",
+   "name": "Meulti's Backrooms"
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.6.jar",
+   "size": 386918,
+   "sha256": "672d61c88330b11a1372061cec947bd2a28237e0a6acab1255d44659bc3f79c1",
+   "url": "https://edge.forgecdn.net/files/10459/375/mezz_config-1.20.1-forge-0.7.6.jar",
+   "name": "MezzConfig"
+  },
+  {
+   "path": "mods/moreprotectables-1.20.1-1.2.3.10.jar",
+   "size": 222837,
+   "sha256": "088be66bea8c8d0945d858d9a8249f84e204d5c29a212d2c6866d12b9fcd1f66",
+   "url": "https://cdn.modrinth.com/data/KnaNFo7k/versions/4mxLvVmY/moreprotectables-1.20.1-1.2.3.10.jar",
+   "name": "SecurityCraft: More Protectables"
+  },
+  {
+   "path": "mods/mowzies_cataclysm-1.2.1.jar",
+   "size": 29019,
+   "sha256": "04d46a8a926f200747d834de36764382646014166b672fca0e32703842531c3a",
+   "url": "https://edge.forgecdn.net/files/8142/902/mowzies_cataclysm-1.2.1.jar",
+   "name": "Mowzie's Cataclysm"
+  },
+  {
+   "path": "mods/mowziesmobs-1.8.2.jar",
+   "size": 36033850,
+   "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+   "url": "https://edge.forgecdn.net/files/7815/705/mowziesmobs-1.8.2.jar",
+   "name": "Mowzie's Mobs"
+  },
+  {
+   "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+   "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+   "name": "Oculus"
+  },
+  {
+   "path": "mods/palamod-2025.1.9-forge-1.20.1.jar",
+   "size": 215692383,
+   "sha256": "53d6d88993526c9063cc432619f5562f8790871941de3c7f8bb0c592f0e5ec55",
+   "url": "https://edge.forgecdn.net/files/7282/318/palamod-2025.1.9-forge-1.20.1.jar",
+   "name": "Palamod Recreated"
+  },
+  {
+   "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "size": 136923,
+   "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+   "url": "https://edge.forgecdn.net/files/6231/176/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "name": "Resourceful Config"
+  },
+  {
+   "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "size": 432753,
+   "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+   "url": "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "name": "Resourceful Lib"
+  },
+  {
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar",
+   "size": 1349800,
+   "sha256": "b9a289007d3b5026bb2e2619e82f608fbf2be900d9dce3a5f044a0cf3f99fbba",
+   "url": "https://edge.forgecdn.net/files/10741/75/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar",
+   "name": "Sophisticated Backpacks"
+  },
+  {
+   "path": "mods/sophisticatedcore-1.20.1-1.5.54.2580.jar",
+   "size": 1819586,
+   "sha256": "efe89dbcd45c913835dc2ade6c46099bf4b5aea087c06591e87be68aee5ecb5f",
+   "url": "https://edge.forgecdn.net/files/10740/926/sophisticatedcore-1.20.1-1.5.54.2580.jar",
+   "name": "Sophisticated Core"
+  },
+  {
+   "path": "mods/sophisticatedstorage-1.20.1-1.5.34.2312.jar",
+   "size": 2140917,
+   "sha256": "89dad8348e5f405c2ac7b4065da4cc2b2118062ae9a03cba978f4eee1ac333d6",
+   "url": "https://edge.forgecdn.net/files/10741/81/sophisticatedstorage-1.20.1-1.5.34.2312.jar",
+   "name": "Sophisticated Storage"
+  },
+  {
+   "path": "mods/stalwart-dungeons-1.20.1-1.2.8.jar",
+   "size": 1049721,
+   "sha256": "c0b967220e751629da248151a30d8d21f9cf3afc6c92da0aa8bd838a05f8fd7a",
+   "url": "https://edge.forgecdn.net/files/4703/671/stalwart-dungeons-1.20.1-1.2.8.jar",
+   "name": "Stalwart Dungeons"
+  },
+  {
+   "path": "mods/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar",
+   "size": 784975,
+   "sha256": "701f3176ba6f3daeae889b448c036291feb7674a33da34a84bc7e1c002215586",
+   "url": "https://edge.forgecdn.net/files/10612/85/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar",
+   "name": "SuperMartijn642's Core Lib"
+  },
+  {
+   "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "size": 23332091,
+   "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+   "url": "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "name": "The Twilight Forest"
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "size": 4923439,
+   "sha256": "f171e99fa99f007ef013af5306f6c490fe79a11be7e1b18940147d75ced045b9",
+   "url": "https://edge.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar",
+   "name": "Simple Voice Chat"
+  },
+  {
+   "path": "mods/voicechat_spells-1.1.0.jar",
+   "size": 26057305,
+   "sha256": "e1a8fddbb8738ae44e3c40a4f1683301d07ce0971ae451a408e4c45f6e7d2942",
+   "url": "https://edge.forgecdn.net/files/9362/798/voicechat_spells-1.1.0.jar",
+   "name": "VoiceChat Spells"
+  },
+  {
+   "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+   "size": 536782,
+   "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+   "url": "https://edge.forgecdn.net/files/8849/482/waystones-forge-1.20.1-14.1.21.jar",
+   "name": "Waystones"
+  },
+  {
+   "path": "resourcepacks/Beautiful-Enchanted-Books-MC-1.20.X-9.1.0.zip",
+   "size": 1774858,
+   "sha256": "fe8d0b92100ee96fcfb09b035b39432e3b23abd86d021f6dc00fc83179e277b1",
+   "url": "https://edge.forgecdn.net/files/9866/998/Beautiful-Enchanted-Books-MC-1.20.X-9.1.0.zip",
+   "name": "Beautiful Enchanted Books"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+   "size": 567666,
+   "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+   "url": "https://edge.forgecdn.net/files/10018/745/ComplementaryReimagined_r5.10.1.zip",
+   "name": "Complementary Shaders - Reimagined"
+  }
+ ],
+ "bundle": {
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/configs/8984be49d8bc94e2979fbcb328613c2bcd9012ae11a205015e8f8636c6ea2421.zip",
+  "size": 219529,
+  "sha256": "8984be49d8bc94e2979fbcb328613c2bcd9012ae11a205015e8f8636c6ea2421"
+ },
+ "recipes": [
+  {
+   "path": "resourcepacks/ZNI Menu Fix.zip",
+   "vanilla": [
+    "assets/minecraft/texts/splashes.txt",
+    "assets/minecraft/textures/gui/accessibility.png",
+    "assets/minecraft/textures/gui/checkbox.png",
+    "assets/minecraft/textures/gui/header_separator.png",
+    "assets/minecraft/textures/gui/light_dirt_background.png",
+    "assets/minecraft/textures/gui/options_background.png",
+    "assets/minecraft/textures/gui/slider.png",
+    "assets/minecraft/textures/gui/tab_button.png",
+    "assets/minecraft/textures/gui/title/background/panorama_0.png",
+    "assets/minecraft/textures/gui/title/background/panorama_1.png",
+    "assets/minecraft/textures/gui/title/background/panorama_2.png",
+    "assets/minecraft/textures/gui/title/background/panorama_3.png",
+    "assets/minecraft/textures/gui/title/background/panorama_4.png",
+    "assets/minecraft/textures/gui/title/background/panorama_5.png",
+    "assets/minecraft/textures/gui/title/background/panorama_overlay.png",
+    "assets/minecraft/textures/gui/title/edition.png",
+    "assets/minecraft/textures/gui/title/edition.png.mcmeta",
+    "assets/minecraft/textures/gui/title/minceraft.png",
+    "assets/minecraft/textures/gui/title/minceraft.png.mcmeta",
+    "assets/minecraft/textures/gui/title/minecraft.png",
+    "assets/minecraft/textures/gui/title/minecraft.png.mcmeta",
+    "assets/minecraft/textures/gui/title/mojangstudios.png",
+    "assets/minecraft/textures/gui/widgets.png"
+   ],
+   "inline": {
+    "pack.mcmeta": "ewogInBhY2siOiB7CiAgInBhY2tfZm9ybWF0IjogMTUsCiAgImRlc2NyaXB0aW9uIjogIlJlbWV0IGxlIGxvZ28gZXQgbGVzIGJvdXRvbnMgZCdvcmlnaW5lIGR1IG1lbnUiCiB9Cn0="
+   }
+  }
+ ],
+ "resourcePacks": [
+  "ZNI Menu Fix.zip",
+  "Beautiful-Enchanted-Books-MC-1.20.X-9.1.0.zip"
+ ],
+ "shader": "ComplementaryReimagined_r5.10.1.zip"
+}

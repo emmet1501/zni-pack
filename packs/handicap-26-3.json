@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "name": "Handicap",
+ "version": "2026.12.31-17.55.01",
+ "minecraft": "26.3",
+ "forge": "26.3.0.119",
+ "loader": "neoforge",
+ "files": [
+  {
+   "path": "mods/Essential_1-5-3_neoforge_26-3.jar",
+   "size": 52887119,
+   "sha256": "46fa1135cb8ad2f93bd1ca8f5641968d973d0bb1f67a0b98060b3a4294c2e54e",
+   "url": "https://edge.forgecdn.net/files/10140/121/Essential_1-5-3_neoforge_26-3.jar",
+   "name": "Essential Mod",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/1004/127/256/256/638525051411002219.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/essential-mod"
+  },
+  {
+   "path": "mods/Jade-mc26.3-NeoForge-26.3.5.jar",
+   "size": 1084541,
+   "sha256": "c981ed9ad46613d0805dd10a435190d92e6850a61df3c5f4f6d653e24ef0b712",
+   "url": "https://edge.forgecdn.net/files/9042/207/Jade-mc26.3-NeoForge-26.3.5.jar",
+   "name": "Jade 🔍",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/207/323/256/256/636965628804677340.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/jade"
+  },
+  {
+   "path": "mods/dreamsmenu-neoforge-1.3.6-26.3.jar",
+   "size": 26790188,
+   "sha256": "a319aeb913371af8ecb7e13d0a763861f0ce1f1554963c96758cf17065add509",
+   "url": "https://cdn.modrinth.com/data/cSCH7XSD/versions/qIhaqXyB/dreamsmenu-neoforge-1.3.6%2B26.3.jar",
+   "name": "Dreams Menu",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/2306/179/256/256/639329763169961185_animated.gif",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/dreams-menu"
+  },
+  {
+   "path": "mods/handicap-neoforge-1.10.0-mc26.3.jar",
+   "size": 747591,
+   "sha256": "e30e2d7eb5840d5c7f1d15d60529591ab86a9d68ecfab8efbf268b40dbac43f8",
+   "url": "https://edge.forgecdn.net/files/10648/425/handicap-neoforge-1.10.0-mc26.3.jar",
+   "name": "Handicap - Random disabilities",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/2138/323/256/256/639282184767791449.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/handicap"
+  },
+  {
+   "path": "mods/jei-26.3-neoforge-31.24.0.132.jar",
+   "size": 7118801,
+   "sha256": "a147aadebcbd92d4cd5b103fd315c89ebe65b7bb57a291ae1b4134d0e3a0505c",
+   "url": "https://edge.forgecdn.net/files/9885/462/jei-26.3-neoforge-31.24.0.132.jar",
+   "name": "Just Enough Items (JEI)",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/29/69/256/256/635838945588716414.jpeg",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/jei"
+  },
+  {
+   "path": "mods/mezz_config-26.3-neoforge-0.7.6-standalone.jar",
+   "size": 347855,
+   "sha256": "bbcd5f16329fe9dc7162940ad728ca37d37123a1688a177cd08e13844ff221a5",
+   "url": "https://edge.forgecdn.net/files/10459/388/mezz_config-26.3-neoforge-0.7.6-standalone.jar",
+   "name": "MezzConfig",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/2038/374/256/256/639246433191280078.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig"
+  },
+  {
+   "path": "mods/voicechat-neoforge-2.6.28-26.3.jar",
+   "size": 4939439,
+   "sha256": "64dc1bcda3d76de4dd6b40bffda227510dcfad924984aeefd060edae8613cb8b",
+   "url": "https://edge.forgecdn.net/files/10251/724/voicechat-neoforge-2.6.28-26.3.jar",
+   "name": "Simple Voice Chat",
+   "icon": "https://media.forgecdn.net/avatars/thumbnails/391/367/256/256/637584172062782791.png",
+   "web": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"
+  }
+ ],
+ "resourcePacks": [],
+ "news": [
+  {
+   "version": "2026.12.31-17.55.01",
+   "text": "Première version du pack."
+  }
+ ]
+}

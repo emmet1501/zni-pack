@@ -35,26 +35,20 @@
    "name": "Les Sans Avenirs 2026",
    "text": "Survie terminer",
    "file": "packs/les-sans-avenirs.json",
-   "theme": "aube",
-   "decors": [
-    "aube",
-    "jour",
-    "nuit",
-    "braise"
-   ],
-   "every": 5,
-   "version": "2026.12.31-18.34.36",
+   "theme": "nuit",
+   "decor": "bureaux",
+   "version": "2027.01.01-02.07.05",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 79
   }
  ],
  "launcher": {
-  "build": 20,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/954809689c80224321456bce8d49014290d43482c0746ab667f17cfd98778f1b.bin",
-  "size": 10391178,
-  "sha256": "954809689c80224321456bce8d49014290d43482c0746ab667f17cfd98778f1b",
-  "sig": "fN87bqFD2cmVCAO7tURoTiKPYlbKtKCxWS6dqw3BcKaZXeaFgG2MA9BaxTBvSr6jJ8+gLsXN4D7g8XJJ1amECA=="
+  "build": 21,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/6f60452d7b8d5e8a03f2bff92d47786fbec6dd46f5b96b414fb5e4518e929581.bin",
+  "size": 10419850,
+  "sha256": "6f60452d7b8d5e8a03f2bff92d47786fbec6dd46f5b96b414fb5e4518e929581",
+  "sig": "DkK63xptnPok3lnmU7YzZbv48GALMXPMR/bwl+VySiOBUuQdnMsAntLGl6GqRXmabPNPYs/enXcC8sLVClIrBQ=="
  },
  "posts": [
   {

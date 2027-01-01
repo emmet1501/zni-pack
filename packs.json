@@ -11,10 +11,12 @@
    "decors": [
     "boucle",
     "fige",
-    "biblio"
+    "biblio",
+    "desert",
+    "desertnuit"
    ],
    "every": 2,
-   "version": "2027.01.01-02.47.46",
+   "version": "2027.01.01-10.48.38",
    "minecraft": "26.3",
    "loader": "neoforge",
    "mods": 7
@@ -50,11 +52,11 @@
   }
  ],
  "launcher": {
-  "build": 23,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/dd0178fcb43754838b2f02d94f47d2171a1c811758c028d9e955dcb63ec6fccf.bin",
-  "size": 10498698,
-  "sha256": "dd0178fcb43754838b2f02d94f47d2171a1c811758c028d9e955dcb63ec6fccf",
-  "sig": "c0hx7xGiGEOlR5W3GeiCcsPZRKBwY/VPnjArKniqTSiijtaLq4jW5EH5PEupSzGu/hkbLSGzPBkaWO5pLoYpAQ=="
+  "build": 28,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/cdb1774da330f5a0e41d93f04d452a67862ad5f3c026b99e67f47ed7adb04444.bin",
+  "size": 10525834,
+  "sha256": "cdb1774da330f5a0e41d93f04d452a67862ad5f3c026b99e67f47ed7adb04444",
+  "sig": "EFy04csY/c2KyNcnRciJJIW8XfGEdbYS2uNrniMdyPNdZfAelT+H0GZ/VYC7iZzlfNXEM83AnL4QbxFrYrbNBg=="
  },
  "posts": [
   {

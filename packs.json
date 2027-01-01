@@ -33,22 +33,22 @@
   {
    "id": "les-sans-avenirs",
    "name": "Les Sans Avenirs 2026",
-   "text": "Survie terminer",
+   "text": "Survie terminer (map de la survie dispo en téléchargement !)",
    "file": "packs/les-sans-avenirs.json",
    "theme": "nuit",
    "decor": "bureaux",
-   "version": "2027.01.01-02.08.33",
+   "version": "2027.01.01-02.20.13",
    "minecraft": "1.20.1",
    "loader": "forge",
    "mods": 79
   }
  ],
  "launcher": {
-  "build": 21,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/6f60452d7b8d5e8a03f2bff92d47786fbec6dd46f5b96b414fb5e4518e929581.bin",
-  "size": 10419850,
-  "sha256": "6f60452d7b8d5e8a03f2bff92d47786fbec6dd46f5b96b414fb5e4518e929581",
-  "sig": "DkK63xptnPok3lnmU7YzZbv48GALMXPMR/bwl+VySiOBUuQdnMsAntLGl6GqRXmabPNPYs/enXcC8sLVClIrBQ=="
+  "build": 22,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/176c10bc7e0fadfb9def8fe9b170b0bf6d8805089d8621f4239231abde64c834.bin",
+  "size": 10424970,
+  "sha256": "176c10bc7e0fadfb9def8fe9b170b0bf6d8805089d8621f4239231abde64c834",
+  "sig": "f3d86/Km0T6EcpiRw0TEtjCdhdhh/YCDjNSgUkvbZUe/I1hlpkHbHizVEmaRmzr1Uj9ywA93Hw8jFUNxTYUXAw=="
  },
  "posts": [
   {

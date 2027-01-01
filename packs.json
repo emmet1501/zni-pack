@@ -61,6 +61,13 @@
  },
  "posts": [
   {
+   "id": "dnzqa803im9s",
+   "pack": "les-sans-avenirs",
+   "date": "2027.01.01-12.21.45",
+   "version": "2027.01.01-12.21.45",
+   "hidden": true
+  },
+  {
    "id": "dnzonb0wt67c",
    "date": "2027.01.01-11.05.25",
    "title": "Le launcher est prêt ! 🎉",

@@ -6,9 +6,15 @@
    "name": "Handicap",
    "text": "Survie Speedrun bientôt dispo !",
    "file": "packs/handicap-26-3.json",
-   "theme": "jour",
-   "decor": "royaume",
-   "version": "2026.12.31-18.34.14",
+   "theme": "aube",
+   "decor": "boucle",
+   "decors": [
+    "boucle",
+    "fige",
+    "biblio"
+   ],
+   "every": 2,
+   "version": "2027.01.01-02.47.46",
    "minecraft": "26.3",
    "loader": "neoforge",
    "mods": 7
@@ -44,11 +50,11 @@
   }
  ],
  "launcher": {
-  "build": 22,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/176c10bc7e0fadfb9def8fe9b170b0bf6d8805089d8621f4239231abde64c834.bin",
-  "size": 10424970,
-  "sha256": "176c10bc7e0fadfb9def8fe9b170b0bf6d8805089d8621f4239231abde64c834",
-  "sig": "f3d86/Km0T6EcpiRw0TEtjCdhdhh/YCDjNSgUkvbZUe/I1hlpkHbHizVEmaRmzr1Uj9ywA93Hw8jFUNxTYUXAw=="
+  "build": 23,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/dd0178fcb43754838b2f02d94f47d2171a1c811758c028d9e955dcb63ec6fccf.bin",
+  "size": 10498698,
+  "sha256": "dd0178fcb43754838b2f02d94f47d2171a1c811758c028d9e955dcb63ec6fccf",
+  "sig": "c0hx7xGiGEOlR5W3GeiCcsPZRKBwY/VPnjArKniqTSiijtaLq4jW5EH5PEupSzGu/hkbLSGzPBkaWO5pLoYpAQ=="
  },
  "posts": [
   {

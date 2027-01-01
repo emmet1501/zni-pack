@@ -10,13 +10,11 @@
    "decor": "boucle",
    "decors": [
     "boucle",
-    "fige",
-    "biblio",
     "desert",
     "desertnuit"
    ],
    "every": 2,
-   "version": "2027.01.01-10.48.38",
+   "version": "2027.01.01-13.44.17",
    "minecraft": "26.3",
    "loader": "neoforge",
    "mods": 7

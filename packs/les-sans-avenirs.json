@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Les Sans Avenirs 2026",
- "version": "2027.01.01-02.20.13",
+ "version": "2027.01.01-12.21.45",
  "minecraft": "1.20.1",
  "forge": "47.4.13",
  "loader": "forge",
@@ -203,15 +203,6 @@
    "name": "Ad Astra",
    "icon": "https://media.forgecdn.net/avatars/thumbnails/641/352/256/256/638043417933656861.png",
    "web": "https://www.curseforge.com/minecraft/mc-mods/ad-astra"
-  },
-  {
-   "path": "mods/advanced-xray-forge-1.20.1-2.18.1-build.22.jar",
-   "size": 146862,
-   "sha256": "d8894b190024135b706fb228e5f29336afc877d701b1690ec8df470ab3f35f77",
-   "url": "https://edge.forgecdn.net/files/4840/340/advanced-xray-forge-1.20.1-2.18.1-build.22.jar",
-   "name": "Advanced XRay (Neoforge Edition)",
-   "icon": "https://media.forgecdn.net/avatars/thumbnails/1015/294/256/256/638540873914699275.png",
-   "web": "https://www.curseforge.com/minecraft/mc-mods/advanced-xray"
   },
   {
    "path": "mods/advancednetherite-forge-2.1.3-1.20.1.jar",
@@ -511,10 +502,10 @@
    "web": "https://www.curseforge.com/minecraft/mc-mods/jei"
   },
   {
-   "path": "mods/journeymap-forge-1.20.1-6.0.9.jar",
-   "size": 4374406,
-   "sha256": "c9f32d50402a4845e0790246e712f28ccd62ee8e2c875ea6b9f48e0c47fc7d14",
-   "url": "https://edge.forgecdn.net/files/10140/829/journeymap-forge-1.20.1-6.0.9.jar",
+   "path": "mods/journeymap-forge-1.20.1-6.0.10.jar",
+   "size": 4376153,
+   "sha256": "ecb1468260cb8bc47ad58b765168937507c10151c0ea2d567d6068ab5d695638",
+   "url": "https://edge.forgecdn.net/files/10743/978/journeymap-forge-1.20.1-6.0.10.jar",
    "name": "JourneyMap",
    "icon": "https://media.forgecdn.net/avatars/thumbnails/9/144/256/256/635421614078544069.png",
    "web": "https://www.curseforge.com/minecraft/mc-mods/journeymap"
@@ -628,28 +619,28 @@
    "web": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib"
   },
   {
-   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
-   "size": 1351422,
-   "sha256": "e6f12390a9ff26bae1afa01693ccd9c72b759a0a803b967bce9ece8e6908447b",
-   "url": "https://edge.forgecdn.net/files/10646/790/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar",
+   "size": 1349800,
+   "sha256": "b9a289007d3b5026bb2e2619e82f608fbf2be900d9dce3a5f044a0cf3f99fbba",
+   "url": "https://edge.forgecdn.net/files/10741/75/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar",
    "name": "Sophisticated Backpacks",
    "icon": "https://media.forgecdn.net/avatars/thumbnails/375/56/256/256/637549610342642859.png",
    "web": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
   },
   {
-   "path": "mods/sophisticatedcore-1.20.1-1.5.53.2562.jar",
-   "size": 1819323,
-   "sha256": "0dd50b032939abed34c1f4d58563b4b10a15c143f6db79658a0d4c974d4293de",
-   "url": "https://edge.forgecdn.net/files/10659/162/sophisticatedcore-1.20.1-1.5.53.2562.jar",
+   "path": "mods/sophisticatedcore-1.20.1-1.5.54.2580.jar",
+   "size": 1819586,
+   "sha256": "efe89dbcd45c913835dc2ade6c46099bf4b5aea087c06591e87be68aee5ecb5f",
+   "url": "https://edge.forgecdn.net/files/10740/926/sophisticatedcore-1.20.1-1.5.54.2580.jar",
    "name": "Sophisticated Core",
    "icon": "https://media.forgecdn.net/avatars/thumbnails/540/438/256/256/637866039314801108.png",
    "web": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core"
   },
   {
-   "path": "mods/sophisticatedstorage-1.20.1-1.5.33.2294.jar",
-   "size": 2141591,
-   "sha256": "01d2e47d1d28a403ad1edfcca0968ee74dbdc2bf720fde1a27227ef6845b7130",
-   "url": "https://edge.forgecdn.net/files/10610/786/sophisticatedstorage-1.20.1-1.5.33.2294.jar",
+   "path": "mods/sophisticatedstorage-1.20.1-1.5.34.2312.jar",
+   "size": 2140917,
+   "sha256": "89dad8348e5f405c2ac7b4065da4cc2b2118062ae9a03cba978f4eee1ac333d6",
+   "url": "https://edge.forgecdn.net/files/10741/81/sophisticatedstorage-1.20.1-1.5.34.2312.jar",
    "name": "Sophisticated Storage",
    "icon": "https://media.forgecdn.net/avatars/thumbnails/543/206/256/256/637872959580005837.png",
    "web": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage"
@@ -739,6 +730,12 @@
  "resourcePacks": [],
  "shader": "ComplementaryReimagined_r5.10.1.zip",
  "news": [
+  {
+   "version": "2027.01.01-12.21.45",
+   "removed": [
+    "Advanced XRay (Neoforge Edition)"
+   ]
+  },
   {
    "version": "2026.12.31-17.40.14",
    "text": "Première version du pack."

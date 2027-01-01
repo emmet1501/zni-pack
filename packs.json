@@ -53,11 +53,11 @@
   }
  ],
  "launcher": {
-  "build": 31,
-  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/4c19cca69e93ffa20b6f0312bc8c2f54deab6548eaa5f7badd3c995389e0d156.bin",
-  "size": 10588810,
-  "sha256": "4c19cca69e93ffa20b6f0312bc8c2f54deab6548eaa5f7badd3c995389e0d156",
-  "sig": "UjqJu0RUI/ejlLxhNTXZcGvfn1L4Y6EuCdq5S6S9FfEh32bEK0eY3J18oq3jbRrxXBa3D+FX8LjZI6D2a3E2DA=="
+  "build": 32,
+  "url": "https://raw.githubusercontent.com/emmet1501/zni-pack/main/launcher/4092bcf4f4d5ba2b9b7ac51d754daef8edc3dfe80607fdc066ae3ad6bd37cbb0.bin",
+  "size": 10581130,
+  "sha256": "4092bcf4f4d5ba2b9b7ac51d754daef8edc3dfe80607fdc066ae3ad6bd37cbb0",
+  "sig": "ov71jUhuL/EPUuk+kaFNuUGs/ZV46qZJo6m/z46hvxfGL3iqQEXuX84IR3QxhHg5+PEu3q8bW53TYOLFBQJBCA=="
  },
  "posts": [
   {

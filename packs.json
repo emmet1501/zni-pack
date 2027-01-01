@@ -36,7 +36,8 @@
    "version": "2027.01.01-00.48.27",
    "minecraft": "1.20.1",
    "loader": "forge",
-   "mods": 87
+   "mods": 87,
+   "server": "lessansavenirs2027.exaroton.me"
   },
   {
    "id": "les-sans-avenirs",
